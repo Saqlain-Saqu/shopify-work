@@ -1,0 +1,349 @@
+{
+  "sections": {
+    "hero_banner_yAALzL": {
+      "type": "hero-banner",
+      "name": "Hero Banner",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/6515f91c303f25e15f8cd590dfd9163b4f40944a.jpg",
+        "title": "<p>Promote <strong>Power.<\/strong> Get Paid.<\/p>",
+        "content": "<p>Join our athlete program. Get exclusive rewards, earn commissions, and turn your grind into<strong> real income<\/strong> all by promoting what fuels your performance.<\/p>"
+      }
+    },
+    "text_with_image_9yYGtM": {
+      "type": "text-with-image",
+      "blocks": {
+        "block_dUDkqQ": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/d030df0c04eca793975261dda3c59ecce1d70cfc.png",
+            "btn_text": "Sign Up Now",
+            "btn_url": "",
+            "title": "#Join the Team",
+            "description": "<p>Become an official athlete partner. Represent. Earn.<\/p>"
+          }
+        },
+        "block_87d87b": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/1300ec78f21f49cecf7aae1f518a0e5f7b4d884d.png",
+            "btn_text": "Go to Dashboard",
+            "btn_url": "",
+            "title": "#Join the Team",
+            "description": "<p>Become an official athlete partner. Represent. Earn.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "block_dUDkqQ",
+        "block_87d87b"
+      ],
+      "name": "Text with image",
+      "settings": {
+        "title": "<p>Into fitness? <strong>Big on supplements?<\/strong><\/p>",
+        "description": "<p>Promote Voyager Supplement and earn by sharing premium products you believe in. Join our crew, inspire others, and boost your income while helping people crush their fitness goals.<\/p>"
+      }
+    },
+    "benifits_3NmizT": {
+      "type": "benifits",
+      "blocks": {
+        "block_QJtf9R": {
+          "type": "block",
+          "settings": {
+            "title": "Commissions",
+            "description": "<p>Earn a generous 15% commission on every sale made through your referral link. As you excel in promoting Voyager Supplements, there's potential to increase your commission rate even further, see below!<\/p>"
+          }
+        },
+        "block_7FfNd9": {
+          "type": "block",
+          "settings": {
+            "title": "Bonuses",
+            "description": "<p>We believe in rewarding excellence. As a top-performing athlete, you'll have the opportunity to receive exclusive bonuses and incentives.<\/p>"
+          }
+        },
+        "block_MLWeGT": {
+          "type": "block",
+          "settings": {
+            "title": "Discounts",
+            "description": "<p>As a crew member, you'll receive a unique 10% discount code to share with your followers, friends, and family. Plus, you can use it too!<\/p>"
+          }
+        },
+        "block_HDyCGY": {
+          "type": "block",
+          "settings": {
+            "title": "Exclusive Access",
+            "description": "<p>Get exclusive access to our latest innovations before anyone else! As an athlete, you'll be among the first to learn about and promote new products, as well as having the chance to try for free!<\/p>"
+          }
+        },
+        "block_8CaqM7": {
+          "type": "block",
+          "settings": {
+            "title": "Featured Content",
+            "description": "<p>Get featured on Voyager Supplement's social media channels! As an athlete, you'll have the opportunity to showcase your achievements, content, and experiences with our products, gaining exposure and recognition for your hard work.<\/p>"
+          }
+        },
+        "block_hK9LhT": {
+          "type": "block",
+          "settings": {
+            "title": "Giveaways",
+            "description": "<p>You'll have the unique opportunity to participate in exclusive giveaways designed just for our crew. Enjoy the perks of being a part of our team and get a chance to win prizes while promoting our products!<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "block_QJtf9R",
+        "block_7FfNd9",
+        "block_MLWeGT",
+        "block_HDyCGY",
+        "block_8CaqM7",
+        "block_hK9LhT"
+      ],
+      "name": "Benefits section",
+      "settings": {
+        "subtitle": "Benifits",
+        "title": "<p>Why Join the <strong>Crew?<\/strong><\/p>"
+      }
+    },
+    "voyager_section_qJUzPK": {
+      "type": "voyager-section",
+      "blocks": {
+        "rank_eXgVY3": {
+          "type": "rank",
+          "settings": {
+            "requirements_title": "Cadet",
+            "requirements": "Requirements",
+            "requirements_text": "<ul><li>Sign up and complete an onboarding. <\/li><\/ul>",
+            "benefits": "benefits",
+            "benefits_text": "<ul><li>10% discount code.<\/li><li>15% commission on referred sales.<\/li><\/ul>"
+          }
+        },
+        "rank_qTqbER": {
+          "type": "rank",
+          "settings": {
+            "requirements_title": "Lieutenant",
+            "requirements": "Requirements",
+            "requirements_text": "<ul><li>5 units sold through referral link or code per month<\/li><\/ul>",
+            "benefits": "benefits",
+            "benefits_text": "<ul><li>All Cadet benefits.<\/li><li>10% discount code.<\/li><li>Increased commission of 16% on referred sales.<\/li><li>Monthly $50 gift card upon achieving sales target.<\/li><\/ul>"
+          }
+        },
+        "rank_8GCCT9": {
+          "type": "rank",
+          "settings": {
+            "requirements_title": "Commander",
+            "requirements": "Requirements",
+            "requirements_text": "<ul><li>10 units sold through referral link or code per month<\/li><li>Active engagement in community events and promotions.<\/li><\/ul>",
+            "benefits": "benefits",
+            "benefits_text": "<ul><li>All Cadet benefits.<\/li><li>10% discount code.<\/li><li>Promoted in Voyager social media.<\/li><li>Monthly $50 cash bonus for top performers.<\/li><li>Participate in testing and influence upcoming products.<\/li><\/ul>"
+          }
+        },
+        "rank_Pqymyb": {
+          "type": "rank",
+          "settings": {
+            "requirements_title": "Captain",
+            "requirements": "Requirements",
+            "requirements_text": "<ul><li>25 units sold through referral link or code per month<\/li><li>Active engagement in community events and promotions.<\/li><\/ul>",
+            "benefits": "benefits",
+            "benefits_text": "<ul><li>All Commander benefits.<\/li><li>10% discount code.<\/li><li>20% commission on referred sales.<\/li><li>Promoted in Voyager social media.<\/li><li>Feature in promotional campaigns and on our official website.<\/li><li>Participate in testing and influence upcoming products.<\/li><\/ul>"
+          }
+        },
+        "rank_py9FU7": {
+          "type": "rank",
+          "settings": {
+            "requirements_title": "Admiral",
+            "requirements": "",
+            "requirements_text": "<ul><li>The Voyager crew will reach out to you for sponsorship opportunities...<\/li><\/ul>",
+            "benefits": "",
+            "benefits_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "rank_eXgVY3",
+        "rank_qTqbER",
+        "rank_8GCCT9",
+        "rank_Pqymyb",
+        "rank_py9FU7"
+      ],
+      "name": "Voyager Chain",
+      "settings": {
+        "title": "<p><strong>Voyager <\/strong>Chain of Command<\/p>"
+      }
+    },
+    "collapsible_content_Wd6Lb4": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_6twHfH": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What makes Voyager Pre-Workout different from other brands?",
+            "icon": "none",
+            "row_content": "<p>Voyager stands apart by delivering clean, effective performance fuel without shortcuts. We use clinically dosed ingredients, never underfill to cut costs, and avoid proprietary blends so you know exactly what you're getting. No artificial flavors, dyes, or sweeteners — just science-backed results, not hype.<\/p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_hLLWmP": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Does this have any artificial ingredients?",
+            "icon": "none",
+            "row_content": "<p>Voyager stands apart by delivering clean, effective performance fuel without shortcuts. We use clinically dosed ingredients, never underfill to cut costs, and avoid proprietary blends so you know exactly what you're getting. No artificial flavors, dyes, or sweeteners — just science-backed results, not hype.<\/p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_VQpctc": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Do you use proprietary blends?",
+            "icon": "none",
+            "row_content": "<p>Voyager stands apart by delivering clean, effective performance fuel without shortcuts. We use clinically dosed ingredients, never underfill to cut costs, and avoid proprietary blends so you know exactly what you're getting. No artificial flavors, dyes, or sweeteners — just science-backed results, not hype.<\/p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_zmeUjp": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Are your products safe and tested?",
+            "icon": "none",
+            "row_content": "<p>Voyager stands apart by delivering clean, effective performance fuel without shortcuts. We use clinically dosed ingredients, never underfill to cut costs, and avoid proprietary blends so you know exactly what you're getting. No artificial flavors, dyes, or sweeteners — just science-backed results, not hype.<\/p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_CpkKgH": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Do I really need supplements if I’m already eating healthy?",
+            "icon": "none",
+            "row_content": "<p>Voyager stands apart by delivering clean, effective performance fuel without shortcuts. We use clinically dosed ingredients, never underfill to cut costs, and avoid proprietary blends so you know exactly what you're getting. No artificial flavors, dyes, or sweeteners — just science-backed results, not hype.<\/p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_DNzWm4": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Will I feel a crash after taking Voyager Pre-Workout?",
+            "icon": "none",
+            "row_content": "<p>Voyager stands apart by delivering clean, effective performance fuel without shortcuts. We use clinically dosed ingredients, never underfill to cut costs, and avoid proprietary blends so you know exactly what you're getting. No artificial flavors, dyes, or sweeteners — just science-backed results, not hype.<\/p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_zgthPd": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How much caffeine is in each scoop?",
+            "icon": "none",
+            "row_content": "<p>Voyager stands apart by delivering clean, effective performance fuel without shortcuts. We use clinically dosed ingredients, never underfill to cut costs, and avoid proprietary blends so you know exactly what you're getting. No artificial flavors, dyes, or sweeteners — just science-backed results, not hype.<\/p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_gxKdgb": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What is your return or satisfaction guarantee policy?",
+            "icon": "none",
+            "row_content": "<p>Voyager stands apart by delivering clean, effective performance fuel without shortcuts. We use clinically dosed ingredients, never underfill to cut costs, and avoid proprietary blends so you know exactly what you're getting. No artificial flavors, dyes, or sweeteners — just science-backed results, not hype.<\/p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_6twHfH",
+        "collapsible_row_hLLWmP",
+        "collapsible_row_VQpctc",
+        "collapsible_row_zmeUjp",
+        "collapsible_row_CpkKgH",
+        "collapsible_row_DNzWm4",
+        "collapsible_row_zgthPd",
+        "collapsible_row_gxKdgb"
+      ],
+      "name": "t:sections.collapsible_content.presets.name",
+      "settings": {
+        "show_layer": false,
+        "back_layer": "shopify:\/\/shop_images\/Group.png",
+        "caption": "",
+        "heading": "Frequently Asked <strong>Questions<\/strong>",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "scheme-4",
+        "container_color_scheme": "scheme-4",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 0,
+        "padding_bottom": 100
+      }
+    },
+    "instagram_slider_Ww77Gm": {
+      "type": "instagram-slider",
+      "blocks": {
+        "image_kjqwwU": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/image_2_png.png"
+          }
+        },
+        "image_QPVxHW": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/image_3_de164833-85d8-4c18-863f-bec23215fb42_png.png"
+          }
+        },
+        "image_zkHGPT": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/image_4_0377e733-eee0-4b65-a109-fbb1dbef77e0_png.png"
+          }
+        },
+        "image_Bpi6My": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/image_4-2_png.png"
+          }
+        },
+        "image_m3pdwM": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/f3b3831a-ff88-4132-8490-3d22a39b9288_jpg.png"
+          }
+        },
+        "image_hJiA7D": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/image_2_png.png"
+          }
+        },
+        "image_a3NzLa": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/f3b3831a-ff88-4132-8490-3d22a39b9288_jpg.png"
+          }
+        }
+      },
+      "block_order": [
+        "image_kjqwwU",
+        "image_QPVxHW",
+        "image_zkHGPT",
+        "image_Bpi6My",
+        "image_m3pdwM",
+        "image_hJiA7D",
+        "image_a3NzLa"
+      ],
+      "name": "Instagram Slider",
+      "settings": {
+        "show_instagram_slider": true,
+        "title": "<p>Follow us on <strong>Instagram<\/strong><\/p>",
+        "text": "Join our Instagram community for a daily dose of sleep inspiration",
+        "button": "@Voyager_Preworkout",
+        "button_url": "#"
+      }
+    }
+  },
+  "order": [
+    "hero_banner_yAALzL",
+    "text_with_image_9yYGtM",
+    "benifits_3NmizT",
+    "voyager_section_qJUzPK",
+    "collapsible_content_Wd6Lb4",
+    "instagram_slider_Ww77Gm"
+  ]
+}

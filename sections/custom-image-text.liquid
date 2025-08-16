@@ -1,0 +1,86 @@
+{{ 'custom-image-text.css' | asset_url | stylesheet_tag }}
+{% style %}
+  .image-text {
+    background-image: url("{{ section.settings.image_bg | image_url }}");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: scroll;
+  }
+{% endstyle %}
+
+<div class="image-text">
+  <div class="image-text__container">
+    <div class="page-width">
+      <div class="image-text__wrapper">
+        <div class="image-text__text-content">
+          {% if section.settings.heading != blank %}
+              <div class="image-text__heading">
+                {{ section.settings.heading }}
+              </div>
+          {% endif %}
+          {% if section.settings.paragraph != blank %}
+              <p class="image-text__paragraph">{{ section.settings.paragraph }}</p>
+          {% endif %}
+          {% if section.settings.btn_text != blank %}
+            <a href="{{ section.settings.btn_url }}" class="image-text__btn-text">{{ section.settings.btn_text }}</a>
+          {% endif %}
+        </div>
+        <div class="image-text__image">
+          <div class="image-text__image-content">
+            {% if section.settings.image != blank %}
+              <img
+                src="{{ section.settings.image | image_url: width: 700 }}"
+                alt="Add Image"
+                loading="lazy"
+              >
+            {% endif %}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Custom Image with Text",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image_bg",
+      "label": "Background Image"
+    },
+    {
+      "type": "richtext",
+      "id": "heading",
+      "label": "Heading"
+    },
+    {
+      "type": "textarea",
+      "id": "paragraph",
+      "label": "Paragraph"
+    },
+    {
+      "type": "text",
+      "id": "btn_text",
+      "label": "Button Text"
+    },
+    {
+      "type": "url",
+      "id": "btn_url",
+      "label": "Button Link"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Right Side Image"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Custom Image with Text"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,200 @@
+@font-face {
+    font-family: 'Big Shoulders Display';
+    src: url('BigShouldersDisplay-Black.woff2') format('woff2'),
+        url('BigShouldersDisplay-Black.woff') format('woff');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Big Shoulders Display';
+    src: url('BigShouldersDisplay-Light.woff2') format('woff2'),
+        url('BigShouldersDisplay-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Big Shoulders Display';
+    src: url('BigShouldersDisplay-Medium.woff2') format('woff2'),
+        url('BigShouldersDisplay-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Big Shoulders Display';
+    src: url('BigShouldersDisplay-ExtraBold.woff2') format('woff2'),
+        url('BigShouldersDisplay-ExtraBold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Big Shoulders Display';
+    src: url('BigShouldersDisplay-SemiBold.woff2') format('woff2'),
+        url('BigShouldersDisplay-SemiBold.woff') format('woff');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Big Shoulders Display';
+    src: url('BigShouldersDisplay-Bold.woff2') format('woff2'),
+        url('BigShouldersDisplay-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Big Shoulders Display';
+    src: url('BigShouldersDisplay-Regular.woff2') format('woff2'),
+        url('BigShouldersDisplay-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Big Shoulders Display';
+    src: url('BigShouldersDisplay-Thin.woff2') format('woff2'),
+        url('BigShouldersDisplay-Thin.woff') format('woff');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* ======================================= ========================================= */
+
+@font-face {
+    font-family: 'DIN Next W1G';
+    src: url('../assets/DINNextW1G.woff2') format('woff2'),
+        url('../assets/DINNextW1G.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DIN Next W1G';
+    src: url('../assets/DINNextW1G-Black.woff2') format('woff2'),
+        url('../assets/DINNextW1G-Black.woff') format('woff');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DIN Next W1G';
+    src: url('../assets/DINNextW1G-BlackItalic.woff2') format('woff2'),
+        url('../assets/DINNextW1G-BlackItalic.woff') format('woff');
+    font-weight: 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DIN Next W1G';
+    src: url('../assets/DINNextW1G-Bold.woff2') format('woff2'),
+        url('../assets/DINNextW1G-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DIN Next W1G';
+    src: url('../assets/DINNextW1G-BoldItalic.woff2') format('woff2'),
+        url('../assets/DINNextW1G-BoldItalic.woff') format('woff');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DIN Next W1G';
+    src: url('../assets/DINNextW1G-Heavy.woff2') format('woff2'),
+        url('../assets/DINNextW1G-Heavy.woff') format('woff');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DIN Next W1G';
+    src: url('../assets/DINNextW1G-HeavyItalic.woff2') format('woff2'),
+        url('../assets/DINNextW1G-HeavyItalic.woff') format('woff');
+    font-weight: 800;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DIN Next W1G';
+    src: url('../assets/DINNextW1G-LightItalic.woff2') format('woff2'),
+        url('../assets/DINNextW1G-LightItalic.woff') format('woff');
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DIN Next W1G';
+    src: url('../assets/DINNextW1G-Italic.woff2') format('woff2'),
+        url('../assets/DINNextW1G-Italic.woff') format('woff');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DIN Next W1G';
+    src: url('../assets/DINNextW1G-Light.woff2') format('woff2'),
+        url('../assets/DINNextW1G-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DIN Next W1G';
+    src: url('../assets/DINNextW1G-Medium.woff2') format('woff2'),
+        url('../assets/DINNextW1G-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DIN Next W1G';
+    src: url('../assets/DINNextW1G-UltraLightItalic.woff2') format('woff2'),
+        url('../assets/DINNextW1G-UltraLightItalic.woff') format('woff');
+    font-weight: 200;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DIN Next W1G';
+    src: url('../assets/DINNextW1G-UltraLight.woff2') format('woff2'),
+        url('../assets/DINNextW1G-UltraLight.woff') format('woff');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DIN Next W1G';
+    src: url('../assets/DINNextW1G-MediumItalic.woff2') format('woff2'),
+        url('../assets/DINNextW1G-MediumItalic.woff') format('woff');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+

@@ -1,0 +1,194 @@
+.voyager-card__title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+.voyager-section {
+    padding-bottom: 100px;
+    background-color: #000;
+    position: relative;
+}
+.voyager-section > .page-width {
+    position: relative;
+    z-index: 1;
+}
+.voyager-section__container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.voyager-section:after {
+    content: "";
+    position: absolute;
+    bottom: 137px;
+    background: #e13c5d4d;
+    backdrop-filter: blur(243.100006px);
+    width: 200px;
+    height: 200px;
+    left: -58px;
+    opacity: 1;
+    border-radius: 50%;
+    filter: blur(40px);
+    z-index: 0;
+}
+.voyager-section__grid {
+    display: flex;
+    backdrop-filter: blur(20px);
+    border: 2px solid #ffffff;
+    border-radius: 30px;
+}
+.voyager-section__grid li {
+    padding: 0;
+    margin: 0;
+    font-family: Space Grotesk;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.2;
+    letter-spacing: 0;
+}
+.voyager-section__grid h5 {
+    font-family: Space Grotesk;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 20px;
+    letter-spacing: -0.3px;
+    color: #FFFFFF;
+    margin: 0;
+    padding: 14px 20px;
+    border-block: 2px solid #ffffff;
+}
+.voyager-section__grid ul {
+    padding: 0;
+    margin: 0;
+    padding: 20px 20px 20px 40px;
+    display: flex;
+    flex-direction: column;
+    grid-gap: 15px;
+    min-height: 200px;
+}
+.voyager-card__benefits {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.voyager-section__grid li::marker {
+  color: red; 
+  font-size: 1.2em;
+}
+.voyager-card__requirement-title {
+    margin: 0;
+    font-family: Big Shoulders Display;
+    font-weight: 900;
+    color: #E13C5D;
+    font-size: 25px;
+    line-height: 100%;
+    letter-spacing: 0;
+    text-transform: uppercase;
+    padding: 20px 20px;
+    border-bottom: 2px solid #ffffff;
+    border-right: 2px solid #ffffff;
+}
+.voyager-card:last-child {
+    border-right: unset;
+}
+.voyager-card {
+    flex: 1;
+    border-right: 2px solid #ffffff;
+}
+.voyager-card:last-child .voyager-card__benefits h4,
+.voyager-card:last-child .voyager-card__requirement-title {
+    border-right: unset;
+}
+.voyager-card__requirements {
+    font-family: Space Grotesk;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 20px;
+    letter-spacing: -0.3px;
+    color: #FFFFFF;
+    margin: 0;
+    padding: 14px 20px;
+    border-bottom: 2px solid #ffffff;
+}
+.benefits .voyager-card__requirements {
+    border-top: 2px solid #ffffff;
+}
+.voyager-card__benefits {
+    height: 100%;
+}
+.benefits .voyager-card__benefits {
+    padding-bottom: 60px;
+}
+@media screen and (max-width:1279px) {
+    .voyager-section__grid {
+        flex-wrap: wrap;
+    }
+    .voyager-card {
+        flex: 33.33%;
+        max-width: 33.33%;
+    }
+    .voyager-card:nth-child(3) .voyager-card__requirement-title {
+        border-right: unset;
+    }
+    .voyager-card:nth-child(3) {
+        border: none;
+    }
+    .voyager-section__grid .voyager-card:nth-child(4),
+    .voyager-section__grid .voyager-card:nth-child(5) {
+        border-top: 2px solid #ffffff;
+    }
+    .voyager-card:last-child {
+        border-right: 2px solid #ffffff;
+    }
+    .voyager-card__requirement-title {
+        border-right: unset;
+    }
+}
+@media screen and (max-width:990px) {
+    .voyager-section__grid ul {
+        margin: 0;
+        padding: 14px 14px 14px 35px;
+        grid-gap: 10px;
+        min-height: 200px;
+    }
+    .voyager-section__grid li {
+        font-size: 14px;
+    }
+    .voyager-card__requirements {
+        font-size: 16px;
+        padding: 14px 20px;
+    }
+    .voyager-card__requirement-title {
+        font-size: 18px;
+        padding: 14px;
+    }
+    .voyager-card__title {
+        font-size: 40px;
+    }
+}
+
+@media screen and (max-width:767px) {
+    .voyager-card:nth-child(3) {
+        border-right: 2px solid #ffffff;
+    }
+    .voyager-section__grid .voyager-card:nth-child(3) .voyager-card__requirement-title,
+     .voyager-section__grid .voyager-card:nth-child(4) .voyager-card__requirement-title {
+        border-top: 2px solid #ffffff;
+     }
+    .voyager-section__grid .voyager-card:nth-child(2),
+     .voyager-section__grid .voyager-card:nth-child(4),
+     .voyager-section__grid .voyager-card:nth-child(6) {
+        border: unset ;
+     }
+    .voyager-card {
+        flex: 50%;
+        max-width: 50%;
+    }
+    .voyager-section__grid ul {
+        min-height: 100px;
+    }
+    .voyager-section__grid {
+        border-radius: 10px;
+    }
+    .voyager-section {
+        padding-bottom: 50px;
+    }
+}

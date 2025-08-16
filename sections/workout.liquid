@@ -1,0 +1,137 @@
+{{ "workout.css" | asset_url | stylesheet_tag }}
+<div class="workout image-animation-section">
+    {% if section.settings.bg_image != blank %}
+        <div class="wrokout_bg_image image-animation-image">
+            <img src="{{ section.settings.bg_image | image_url: width: "1400x" }}" alt="">
+        </div>
+    {% endif %}
+    <div class="page-width">
+        <div class="workout__wrapper">
+            {% if section.settings.title != blank %}
+                <div class="workout__title h-medium">
+                    {{ section.settings.title }}
+                </div>
+            {% endif %}
+            <div class="wrokout__slider" js-wrokout-slider>
+                <div class="swiper-wrapper">
+                    {% for block in section.blocks %}
+                        <div class="swiper-slide wrokout__card gradient-border">
+                            {% if block.settings.card_icon != blank %}
+                                <div class="wrokout__card_image">
+                                    <img src="{{ block.settings.card_icon | image_url: width: "600x"  }}" alt="">
+                                </div>
+                            {% endif %}
+                            {% if block.settings.title != blank %}
+                                <div class="wrokout__card_title" style="color: {{ block.settings.text_color }}">
+                                    {{ block.settings.title }}
+                                </div>
+                            {% endif %}
+                            {% if block.settings.description != blank %}
+                                <div class="wrokout__card_description">
+                                    {{ block.settings.description }}
+                                </div>
+                            {% endif %}
+                        </div>
+                    {% endfor %}
+                </div>
+                <div class="wrokout__slider-button-prev"></div>
+                <div class="wrokout__slider-button-next"></div>
+            </div>
+            {% if section.settings.btn_text != blank %}
+                <a href="{{ section.settings.btn_url }}" class="wrokout__btn button">
+                    <span>{{ section.settings.btn_text }}</span>
+                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M13.75 0.999999C13.75 0.585786 13.4142 0.25 13 0.249999L6.25 0.249999C5.83579 0.249999 5.5 0.585786 5.5 0.999999C5.5 1.41421 5.83579 1.75 6.25 1.75H12.25V7.75C12.25 8.16421 12.5858 8.5 13 8.5C13.4142 8.5 13.75 8.16421 13.75 7.75L13.75 0.999999ZM1 13L1.53033 13.5303L13.5303 1.53033L13 0.999999L12.4697 0.469669L0.46967 12.4697L1 13Z" fill="white"/>
+                    </svg>
+                </a>
+            {% endif %}
+        </div>
+    </div>
+</div>
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        new Swiper('[js-wrokout-slider]', {
+            spaceBetween: 20,
+            slidesPerView: 1.2,
+            watchSlidesProgress: true,
+            draggable: true,
+            autoHeight: false,
+            watchOverflow: true,
+            threshold: 10,
+            mousewheel: {
+                forceToAxis: true
+            },
+            navigation: {
+                nextEl: '.wrokout__slider-button-next', 
+                prevEl: '.wrokout__slider-button-prev',
+            },
+            breakpoints: {
+                640: { slidesPerView: 1.8 },
+                768: { slidesPerView: 2 },
+                1024: { slidesPerView: 3 },
+                1200: { slidesPerView: 3.6 },
+            },
+        });
+    });
+</script>
+{% schema %}
+  {
+    "name": "Workout section",
+    "settings": [
+        {
+          "type": "image_picker",
+          "id": "bg_image",
+          "label": "Bg image"
+        },
+        {
+          "type": "richtext",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "text",
+          "id": "btn_text",
+          "label": "Button text"
+        },
+        {
+          "type": "url",
+          "id": "btn_url",
+          "label": "Button url"
+        },
+    ],
+    "blocks": [
+      {
+        "name": "Card",
+        "type": "block",
+        "settings": [
+            {
+              "type": "image_picker",
+              "id": "card_icon",
+              "label": "Card icon"
+            },
+            {
+              "type": "richtext",
+              "id": "title",
+              "label": "Title"
+            },
+            {
+              "type": "color",
+              "id": "text_color",
+              "label": "Text color",
+              "default": "#E13C5D"
+            },
+            {
+              "type": "richtext",
+              "id": "description",
+              "label": "Description"
+            },
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Workout section"
+      }
+    ]
+  }
+{% endschema %}

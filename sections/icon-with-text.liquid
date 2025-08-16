@@ -1,0 +1,71 @@
+{{ "icon-with-text.css" | asset_url | stylesheet_tag }}
+
+<div class="icon-with-text">
+    <div class="page-width">
+        <div class="icon-with-text__wrapper">
+            {% for block in section.blocks %}
+                <div class="icon-with-text__card gradient-border">
+                    {% if block.settings.card_icon != blank %}
+                        <div class="icon-with-text__card_image">
+                            <img src="{{ block.settings.card_icon | image_url: width: "600x"  }}" alt="">
+                        </div>
+                    {% endif %}
+                    {% if block.settings.title != blank %}
+                        <div class="icon-with-text__card_title" style="color: {{ block.settings.text_color }}">
+                            {{ block.settings.title }}
+                        </div>
+                    {% endif %}
+                    {% if block.settings.description != blank %}
+                        <div class="icon-with-text__card_description">
+                            {{ block.settings.description }}
+                        </div>
+                    {% endif %}
+                </div>
+            {% endfor %}
+        </div>
+    </div>
+</div>
+{% schema %}
+  {
+    "name": "Icon with text",
+    "settings": [
+      
+    ],
+     "blocks": [
+      {
+        "name": "Card",
+        "type": "block",
+        "settings": [
+            {
+              "type": "image_picker",
+              "id": "card_icon",
+              "label": "Card icon"
+            },
+            {
+              "type": "richtext",
+              "id": "title",
+              "label": "Title"
+            },
+            {
+              "type": "color",
+              "id": "text_color",
+              "label": "Text color",
+              "default": "#E13C5D"
+            },
+            {
+              "type": "richtext",
+              "id": "description",
+              "label": "Description"
+            },
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Icon with text",
+        "settings": {
+        }
+      }
+    ]
+  }
+{% endschema %}

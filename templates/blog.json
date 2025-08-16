@@ -1,0 +1,140 @@
+{
+  "sections": {
+    "blog_newsletter_b69i8g": {
+      "type": "blog-newsletter",
+      "name": "Blog Newsletter",
+      "settings": {
+        "bg_image": "shopify:\/\/shop_images\/Banner_Design_2_1.png",
+        "custom_title": "BLOGS",
+        "custom_desc": "<p>Get access to our latest posts by signing up for our newsletter.<\/p>"
+      }
+    },
+    "main": {
+      "type": "main-blog",
+      "blocks": {
+        "blog_tag_X49d6a": {
+          "type": "blog_tag",
+          "settings": {
+            "tag_handle": "health",
+            "tag_label": "health"
+          }
+        },
+        "blog_tag_DQdKcG": {
+          "type": "blog_tag",
+          "settings": {
+            "tag_handle": "mental health",
+            "tag_label": "mental health"
+          }
+        },
+        "blog_tag_FxXdfm": {
+          "type": "blog_tag",
+          "settings": {
+            "tag_handle": "nutrition",
+            "tag_label": "nutrition"
+          }
+        },
+        "blog_tag_6kJkTR": {
+          "type": "blog_tag",
+          "settings": {
+            "tag_handle": "optimization",
+            "tag_label": "optimization"
+          }
+        },
+        "blog_tag_UPffYE": {
+          "type": "blog_tag",
+          "settings": {
+            "tag_handle": "pre workout",
+            "tag_label": "pre workout"
+          }
+        },
+        "blog_tag_Q3czzn": {
+          "type": "blog_tag",
+          "settings": {
+            "tag_handle": "workout routines",
+            "tag_label": "workout routines"
+          }
+        }
+      },
+      "block_order": [
+        "blog_tag_X49d6a",
+        "blog_tag_DQdKcG",
+        "blog_tag_FxXdfm",
+        "blog_tag_6kJkTR",
+        "blog_tag_UPffYE",
+        "blog_tag_Q3czzn"
+      ],
+      "settings": {
+        "layout": "grid",
+        "show_image": true,
+        "image_height": "medium",
+        "show_date": true,
+        "show_author": false,
+        "padding_top": 0,
+        "padding_bottom": 100
+      }
+    },
+    "custom_image_text_jXRDEB": {
+      "type": "custom-image-text",
+      "name": "Custom Image with Text_2",
+      "settings": {
+        "image_bg": "shopify:\/\/shop_images\/Background.png",
+        "heading": "<p>What Does Pre-Workout Do? The <strong>Science <\/strong>Behind the Supplement<\/p>",
+        "paragraph": "What Does Pre-Workout Do? The Science Behind the Supplement Pre-workout supplements have become a staple in the fitness world, known for their ability to boost energy, enhance performance, and inc...",
+        "btn_text": "pre-workout",
+        "btn_url": "#",
+        "image": "shopify:\/\/shop_images\/Product.png"
+      }
+    },
+    "featured_product_WrGmDk": {
+      "type": "featured-product",
+      "blocks": {
+        "title_zA9tGY": {
+          "type": "title",
+          "settings": {}
+        },
+        "variant_picker_Wmh8h8": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "buy_buttons_df8kJa": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": true
+          }
+        }
+      },
+      "block_order": [
+        "title_zA9tGY",
+        "variant_picker_Wmh8h8",
+        "buy_buttons_df8kJa"
+      ],
+      "settings": {
+        "featured_product": "pre-workout",
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-4330689f-2479-4703-8246-b212ec5f434b",
+        "media_size": "medium",
+        "constrain_to_viewport": false,
+        "media_fit": "contain",
+        "thumbnails_left": true,
+        "gallery_layout": "thumbnail_slider",
+        "media_position": "left",
+        "image_zoom": "none",
+        "mobile_thumbnails": "show",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    }
+  },
+  "order": [
+    "blog_newsletter_b69i8g",
+    "main",
+    "custom_image_text_jXRDEB",
+    "featured_product_WrGmDk"
+  ]
+}

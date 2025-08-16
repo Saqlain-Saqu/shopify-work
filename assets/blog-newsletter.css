@@ -1,0 +1,107 @@
+.blog-newsletter__content {
+  background-size: cover;
+  background-position: center;
+  border-radius: 20px;
+  padding: 60px 20px;
+}
+.blog-newsletter {
+  position: relative;
+  overflow: hidden;
+}
+.blog-newsletter__overlay {
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 20px;
+  padding-block: 40px 80px;
+  text-align: center;
+}
+.blog-newsletter__desc.p-large {
+  margin-bottom: 53px;
+}
+.blog-newsletter__title {
+  margin-bottom: 53px;
+  color: var( --color-scarlet-bloom);
+}
+.blog-newsletter__form {
+  display: flex;
+  justify-content: center;
+  max-width: 500px;
+  margin: 0 auto;
+}
+.blog-newsletter__form button {
+  padding: 12px 30px;
+  background: var( --color-scarlet-bloom);
+  color: var(--color-white);
+  border: none;
+  border-radius: 0 50px 50px 0;
+  cursor: pointer;
+  font-weight: bold;
+}
+.blog-newsletter .newsletter-form__field-wrapper .field__input::placeholder {
+      opacity: 1 !important;
+}
+.blog-newsletter .newsletter-form__field-wrapper .field__input {
+    padding: 18.5px 20px;
+    color:var( --color-scarlet-bloom);
+    background-color: transparent;
+    box-shadow: unset;
+    letter-spacing: 0;
+    border: none;
+    opacity: 1 !important;
+}
+.blog-newsletter .newsletter-form__button {
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    font-family: DIN Next W1G;
+    font-weight: 500;
+    letter-spacing: 0;
+    text-transform: uppercase;
+}
+.blog-newsletter .newsletter-form {
+    max-width: 500px;
+}
+.blog-newsletter .newsletter-form__field-wrapper {
+    width: 100%;
+    border: 1px solid var( --color-scarlet-bloom);
+    border-radius: 30px;
+    max-width: 500px;
+    overflow: hidden;
+}
+.blog-newsletter .bg-svg {
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+@media screen and (max-width:990px) {
+  .blog-newsletter__title {
+      margin-bottom: 25px;
+      color: var(--color-scarlet-bloom);
+  }
+  .blog-newsletter__desc.p-large {
+      margin-bottom: 32px;
+  }
+}
+
+@media screen and (max-width:767px) {
+    .blog-newsletter .newsletter-form__button {
+      font-size: 14px;
+      min-width: 100px;
+      padding: 8px 19px;
+    }
+    .blog-newsletter .newsletter-form__field-wrapper .field__input {
+        padding: 12.5px 16px;
+    }
+    .blog-newsletter__desc.p-large {
+      font-size: 18px;
+    }
+    .blog-newsletter__content {
+        padding: 21px 11px;
+    }
+    .blog-newsletter__overlay {
+        background: #00000080;
+        border-radius: 20px;
+        padding-block: 40px 50px;
+        text-align: center;
+    }
+}

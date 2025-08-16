@@ -1,0 +1,327 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.vendor }}",
+            "text_style": "uppercase"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": true
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "price",
+        "variant_picker",
+        "buy_buttons",
+        "description"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-4330689f-2479-4703-8246-b212ec5f434b",
+        "media_size": "large",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "thumbnails_left": true,
+        "gallery_layout": "thumbnail_slider",
+        "media_position": "left",
+        "image_zoom": "none",
+        "mobile_thumbnails": "hide",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    },
+    "collapsible_content_Wd6Lb4": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_6twHfH": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What makes Voyager Pre-Workout different from other brands?",
+            "icon": "none",
+            "row_content": "<p>Voyager stands apart by delivering clean, effective performance fuel without shortcuts. We use clinically dosed ingredients, never underfill to cut costs, and avoid proprietary blends so you know exactly what you're getting. No artificial flavors, dyes, or sweeteners — just science-backed results, not hype.<\/p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_hLLWmP": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Does this have any artificial ingredients?",
+            "icon": "none",
+            "row_content": "<p>Voyager stands apart by delivering clean, effective performance fuel without shortcuts. We use clinically dosed ingredients, never underfill to cut costs, and avoid proprietary blends so you know exactly what you're getting. No artificial flavors, dyes, or sweeteners — just science-backed results, not hype.<\/p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_VQpctc": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Do you use proprietary blends?",
+            "icon": "none",
+            "row_content": "<p>Voyager stands apart by delivering clean, effective performance fuel without shortcuts. We use clinically dosed ingredients, never underfill to cut costs, and avoid proprietary blends so you know exactly what you're getting. No artificial flavors, dyes, or sweeteners — just science-backed results, not hype.<\/p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_zmeUjp": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Are your products safe and tested?",
+            "icon": "none",
+            "row_content": "<p>Voyager stands apart by delivering clean, effective performance fuel without shortcuts. We use clinically dosed ingredients, never underfill to cut costs, and avoid proprietary blends so you know exactly what you're getting. No artificial flavors, dyes, or sweeteners — just science-backed results, not hype.<\/p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_6twHfH",
+        "collapsible_row_hLLWmP",
+        "collapsible_row_VQpctc",
+        "collapsible_row_zmeUjp"
+      ],
+      "name": "t:sections.collapsible_content.presets.name",
+      "settings": {
+        "show_layer": false,
+        "back_layer": "shopify:\/\/shop_images\/Group.png",
+        "caption": "",
+        "heading": "Frequently Asked <strong>Questions<\/strong>",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "scheme-4",
+        "container_color_scheme": "scheme-4",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 0,
+        "padding_bottom": 100
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "disabled": true,
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    },
+    "custom_stack_G3WjEh": {
+      "type": "custom-stack",
+      "blocks": {
+        "block_k8jjeF": {
+          "type": "block",
+          "settings": {
+            "title": "L-Citrulline",
+            "content": "Enhances Pump"
+          }
+        },
+        "block_Gei6qJ": {
+          "type": "block",
+          "settings": {
+            "title": "Malic Acid",
+            "content": "Combats fatigue"
+          }
+        },
+        "block_qtaXTa": {
+          "type": "block",
+          "settings": {
+            "title": "Betaine Anhydrous",
+            "content": "Increases Output"
+          }
+        },
+        "block_tWAVHA": {
+          "type": "block",
+          "settings": {
+            "title": "L-Taurine",
+            "content": "Protects Muscles."
+          }
+        },
+        "block_KqnkNi": {
+          "type": "block",
+          "settings": {
+            "title": "Caffeine",
+            "content": "Energize workouts"
+          }
+        },
+        "block_8hYKft": {
+          "type": "block",
+          "settings": {
+            "title": "L-Theanine",
+            "content": "Enhances Pump"
+          }
+        },
+        "block_bDLTMJ": {
+          "type": "block",
+          "settings": {
+            "title": "Vitamin B-12",
+            "content": "Combats fatigue"
+          }
+        },
+        "block_EXjgKq": {
+          "type": "block",
+          "settings": {
+            "title": "Sea-Salt",
+            "content": "Increases Output"
+          }
+        },
+        "block_XhhcMn": {
+          "type": "block",
+          "settings": {
+            "title": "Potassium",
+            "content": "Protects Muscles."
+          }
+        },
+        "block_4FQX7j": {
+          "type": "block",
+          "settings": {
+            "title": "Rhodiola Rosea",
+            "content": "Energize workouts"
+          }
+        }
+      },
+      "block_order": [
+        "block_k8jjeF",
+        "block_Gei6qJ",
+        "block_qtaXTa",
+        "block_tWAVHA",
+        "block_KqnkNi",
+        "block_8hYKft",
+        "block_bDLTMJ",
+        "block_EXjgKq",
+        "block_XhhcMn",
+        "block_4FQX7j"
+      ],
+      "name": "Custom Stack",
+      "settings": {
+        "title": "<p>SO what’s in the <strong>scoop<\/strong>?<\/p>",
+        "content": "Most pre-workouts are packed with cheap fillers, hidden blends, and artificial junk. We built Voyager to be the opposite: clean, fully disclosed, and clinically dosed — because performance shouldn’t come with compromises."
+      }
+    },
+    "module_info_DBgKEh": {
+      "type": "module-info",
+      "blocks": {
+        "block_QYrqqg": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Group_4797.png",
+            "title": "Extreme Pump & Performance"
+          }
+        },
+        "block_Y3zfHA": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Group_4799.png",
+            "title": "Electrolytes and Vitamins"
+          }
+        },
+        "block_nhyNcE": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Group_4800.png",
+            "title": "No artificial Flavors, Sweeteners, or Dyes"
+          }
+        }
+      },
+      "block_order": [
+        "block_QYrqqg",
+        "block_Y3zfHA",
+        "block_nhyNcE"
+      ],
+      "name": "Module Info",
+      "settings": {
+        "bg_image": "shopify:\/\/shop_images\/243bf3dc5676d75a1aa9c4e0db38c8fb4ceab080.jpg",
+        "title": "<p>30 <strong>Full-Size<\/strong> Servings<\/p>",
+        "content": "<p>No half measures here — every serving is a full scoop, just the way it should be. None of that “<strong>two-scoops-equal-one-serving<\/strong>” nonsense. What you see is what you get: 30 full, uncompromised servings to fuel your goals without the guesswork.<\/p>",
+        "position_img": "shopify:\/\/shop_images\/Transparent-PlanetPunchAngle3_2.png",
+        "image": "shopify:\/\/shop_images\/Supplement_facts_1.png"
+      }
+    },
+    "icon_with_text_GjEDJ4": {
+      "type": "icon-with-text",
+      "blocks": {
+        "block_HLGeAG": {
+          "type": "block",
+          "settings": {
+            "card_icon": "shopify:\/\/shop_images\/Group_4797.png",
+            "title": "<p>Extreme Pump & <br\/>Performance<\/p>",
+            "text_color": "#e13c5d",
+            "description": "<p>Maximize your workout with clinically dosed ingredients designed to push your limits.<\/p><ul><li>6g L-Citrulline for superior blood flow and insane pumps <\/li><li>3.5g Beta-Alanine for strength and endurance<\/li><li>Formulated for athletes who demand results<\/li><\/ul>"
+          }
+        },
+        "block_MDTtFQ": {
+          "type": "block",
+          "settings": {
+            "card_icon": "shopify:\/\/shop_images\/Group_4799.png",
+            "title": "<p>Electrolytes <br\/>and Vitamins<\/p>",
+            "text_color": "#48cae4",
+            "description": "<p>Stay fueled and balanced with electrolytes and essential vitamins that support recovery and endurance.<\/p><ul><li>Maintain hydration during intense training <\/li><li>Includes vital electrolytes for performance<\/li><li>Supports energy metabolism and muscle function<\/li><\/ul>"
+          }
+        },
+        "block_UNWwHG": {
+          "type": "block",
+          "settings": {
+            "card_icon": "shopify:\/\/shop_images\/Group_4800.png",
+            "title": "<p>No artificial Flavors, <br\/>Sweeteners, or Dyes <\/p>",
+            "text_color": "#e13c5d",
+            "description": "<p>You deserve supplements you can trust—free from unnecessary additives, dyes, or artificial sweeteners.<\/p><ul><li>100% transparent formula—no proprietary blends <\/li><li>Naturally flavored for an authentic taste<\/li><li>Just clean energy that works as hard as you do<\/li><\/ul>"
+          }
+        }
+      },
+      "block_order": [
+        "block_HLGeAG",
+        "block_MDTtFQ",
+        "block_UNWwHG"
+      ],
+      "name": "Icon with text",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main",
+    "collapsible_content_Wd6Lb4",
+    "related-products",
+    "custom_stack_G3WjEh",
+    "module_info_DBgKEh",
+    "icon_with_text_GjEDJ4"
+  ]
+}

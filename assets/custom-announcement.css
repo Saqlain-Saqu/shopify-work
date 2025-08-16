@@ -1,0 +1,31 @@
+.custom-announcement {
+    overflow: hidden;
+    padding: 12px 0;
+    background: #E13C5D;
+}
+.custom-announcement .js-marquee-wrapper {
+    display: flex;
+    gap: 20px;
+}
+.custom-announcement .js-marquee {
+    display: flex !important;
+    gap: 20px;
+    float: unset !important;
+}
+.custom-announcement .custom-announcement__text {
+    font-family: 'DIN Next W1G';
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+}
+@media screen and (max-width:767px) {
+    .custom-announcement {
+        padding: 10px 0;
+    }
+    .custom-announcement .custom-announcement__text {
+        font-size: 13px;
+    }
+}

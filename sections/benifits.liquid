@@ -1,0 +1,107 @@
+{{ "benifits.css" | asset_url | stylesheet_tag }}
+
+<div class="benifits">
+    <div class="benifits_shodow">
+        <svg width="566" height="1072" viewBox="0 0 566 1072" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g filter="url(#filter0_f_185_1627)">
+            <circle cx="536" cy="536" r="228" fill="#E13C5D" fill-opacity="0.3"/>
+            </g>
+            <defs>
+            <filter id="filter0_f_185_1627" x="0.899994" y="0.899994" width="1070.2" height="1070.2" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+            <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+            <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+            <feGaussianBlur stdDeviation="153.55" result="effect1_foregroundBlur_185_1627"/>
+            </filter>
+            </defs>
+        </svg>
+    </div>
+    <div class="page-width">
+        <div class="benifits__header">
+            {% if section.settings.subtitle != blank %}
+                <span class="benifits__subtitle">
+                    {{ section.settings.subtitle }}
+                </span>
+            {% endif %}
+            {% if section.settings.title != blank %}
+                <div class="benifits__title h-medium">
+                    {{ section.settings.title }}
+                </div>
+            {% endif %}
+        </div>
+        {% if section.blocks.size > 0 %}
+            <div class="benifits__wrapper" js-benifits-slider>
+                <div class="swiper-wrapper">
+                    {%- for block in section.blocks -%}
+                    <div class="swiper-slide">
+                        <div class="benifits__items gradient-border">
+                            <h2 class="benifits__item_title">
+                                {{ block.settings.title }}
+                            </h2>
+                            <div class="benifits__item_description">
+                                {{ block.settings.description }}
+                            </div>
+                        </div>
+                    </div>
+                    {%- endfor -%}
+                </div>
+            </div>
+        {% endif %}
+    </div>
+</div>
+<script>
+    if (window.innerWidth < 768) {
+        document.addEventListener('DOMContentLoaded', function () {
+            const swiper = new Swiper('[js-benifits-slider]', {
+                slidesPerView: 1.1,
+                spaceBetween: 16, // <-- yahan comma add kiya
+                breakpoints: {
+                    560: {
+                        slidesPerView: 1.5,
+                    },
+                }
+            });
+        });
+    }
+</script>
+{% schema %}
+  {
+    "name": "Benefits section",
+    "settings": [
+        {
+          "type": "text",
+          "id": "subtitle",
+          "label": "Subtitle"
+        },
+        {
+            "type": "richtext",
+            "id": "title",
+            "label": "Title"
+        },
+    ],
+    "blocks": [
+      {
+        "name": "block",
+        "type": "block",
+        "settings": [
+           {
+             "type": "text",
+             "id": "title",
+             "label": "Title"
+           },
+           {
+             "type": "richtext",
+             "id": "description",
+             "label": "Description"
+           },
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Benefits section",
+        "settings": {
+        }
+      }
+    ]
+  }
+{% endschema %}

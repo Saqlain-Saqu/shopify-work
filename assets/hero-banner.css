@@ -1,0 +1,106 @@
+.hero-banner {
+    padding: 62px 0;
+    background: #000000;
+}
+.hero__banner__wrapper {
+    position: relative;
+    border-radius: 50px;
+    overflow: hidden;
+}
+.hero-banner__banner-img {
+    position: relative;
+    padding-bottom: 34%;
+}
+.hero-banner__banner-img.desktop {
+    display: block;
+}
+.hero-banner__banner-img.mobile {
+    display: none;
+}
+.hero-banner__banner-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    object-position: right;
+}
+.hero-banner__content {
+    max-width: 537px;
+    position: absolute;
+    top: 14%;
+    left: 9%;
+}
+
+.hero-banner .hero-banner__title.h-large {
+    margin: 0 0 20px;
+    font-size: 72px;
+}
+
+.hero-banner .hero-banner__para.p-large {
+    line-height: 1.4;   
+    font-size: 20px;
+    opacity: 0.9;
+}
+
+.hero-banner__para.p-large strong {
+    color: #E13C5D;
+}
+
+@media screen and (max-width: 1024px) {
+    .hero-banner__content {
+        max-width: 382px;
+    }
+    .hero-banner__banner-img {
+        padding-bottom: 38%;
+    }
+    .hero-banner .hero-banner__title.h-large {
+        font-size: 50px;
+    }
+    .hero-banner .hero-banner__para.p-large {
+        font-size: 16px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .hero__banner__wrapper {
+        display: flex;
+        flex-direction: column;
+        border-radius: unset;
+    }
+    .hero-banner__banner-img.desktop {
+        display: none;
+    }
+    .hero-banner__banner-img.mobile {
+        display: block;
+    }
+    .hero-banner__content {
+        max-width: 100%;
+        border: 0px;
+        left: 0;
+        padding: 16px;
+        bottom: 0;
+        top: unset;
+    }
+    .hero-banner {
+        padding: 30px 0;
+    }
+    .hero-banner__banner-img {
+        padding-bottom: 100%;
+        margin: 0;
+        border-radius: 16px;
+        overflow: hidden;
+    }
+    .hero-banner .hero-banner__para.p-large {
+        font-size: 12px;
+    }
+    .hero-banner .hero-banner__title.h-large {
+        font-size: 44px;
+        margin: 0 0 24px;
+    }
+    .hero-banner .hero-banner__para.p-large {
+        font-size: 16px;
+    }
+}

@@ -1,0 +1,683 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner_qhNgGq": {
+      "type": "banner",
+      "name": "Banner",
+      "settings": {
+        "text": "<p>No Artificial Flavors, <br/>Sweeteners, or Dyes</p>",
+        "title": "<p>just<br/><strong>pure</strong><br/>power</p>",
+        "button_text": "Shop Now",
+        "btn_url": "#"
+      }
+    },
+    "hero_banner_rPNg9d": {
+      "type": "hero-banner",
+      "name": "Hero Banner",
+      "settings": {
+        "image": "shopify://shop_images/Banner_Design_5.png",
+        "image1": "shopify://shop_images/Transparent_-_Planet_Punch_Angle_3.png",
+        "title": "<p>Promote<strong> Power.</strong> Get Paid.</p>",
+        "content": "<p>Join our athlete program. Get exclusive rewards, earn commissions, and turn your grind into <strong>real income</strong> all by promoting what fuels your performance.</p>"
+      }
+    },
+    "content_with_images_gTa7aH": {
+      "type": "content-with-images",
+      "name": "Centent with images",
+      "settings": {
+        "title": "<p>Our Newest retail partner</p>",
+        "description": "<p>Fresh Thyme just got even fresher! You can now find Voyager Pre-Workout in all their stores. No shipping, no waiting—just grab, go, and get after it.</p>",
+        "btn_text": "Locate a Store",
+        "btn_url": "",
+        "image_2": "shopify://shop_images/image_5.png"
+      }
+    },
+    "workout_zzRhTL": {
+      "type": "workout",
+      "blocks": {
+        "block_3Qcg7G": {
+          "type": "block",
+          "settings": {
+            "card_icon": "shopify://shop_images/Group_4797.png",
+            "title": "<p>Extreme Pump & <br/>Performance</p>",
+            "text_color": "#e13c5d",
+            "description": "<p>Maximize your workout with clinically dosed ingredients designed to push your limits.</p><ul><li>6g L-Citrulline for superior blood flow and insane pumps </li><li>3.5g Beta-Alanine for strength and endurance</li><li>Formulated for athletes who demand results</li></ul>"
+          }
+        },
+        "block_Gn3D7A": {
+          "type": "block",
+          "settings": {
+            "card_icon": "shopify://shop_images/Group_4799.png",
+            "title": "<p>Electrolytes <br/>and Vitamins</p>",
+            "text_color": "#48cae4",
+            "description": "<p>Stay fueled and balanced with electrolytes and essential vitamins that support recovery and endurance.</p><ul><li>Maintain hydration during intense training </li><li>Includes vital electrolytes for performance</li><li>Supports energy metabolism and muscle function</li></ul>"
+          }
+        },
+        "block_YJUBiR": {
+          "type": "block",
+          "settings": {
+            "card_icon": "shopify://shop_images/Group_4800.png",
+            "title": "<p>No artificial Flavors, <br/>Sweeteners, or Dyes</p>",
+            "text_color": "#e13c5d",
+            "description": "<p>You deserve supplements you can trust—free from unnecessary additives, dyes, or artificial sweeteners.</p><ul><li>100% transparent formula—no proprietary blends </li><li>Naturally flavored for an authentic taste</li><li>Just clean energy that works as hard as you do</li></ul>"
+          }
+        }
+      },
+      "block_order": [
+        "block_3Qcg7G",
+        "block_Gn3D7A",
+        "block_YJUBiR"
+      ],
+      "name": "Workout section",
+      "settings": {
+        "title": "<p>Over 300 5-Star Reviews on our <strong>Pre-Workout!</strong></p>",
+        "btn_text": "Shop Now",
+        "btn_url": ""
+      }
+    },
+    "featured_product_WrGmDk": {
+      "type": "featured-product",
+      "blocks": {
+        "title_zA9tGY": {
+          "type": "title",
+          "settings": {}
+        },
+        "variant_picker_Wmh8h8": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "buy_buttons_df8kJa": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": true
+          }
+        }
+      },
+      "block_order": [
+        "title_zA9tGY",
+        "variant_picker_Wmh8h8",
+        "buy_buttons_df8kJa"
+      ],
+      "settings": {
+        "featured_product": "pre-workout",
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-4330689f-2479-4703-8246-b212ec5f434b",
+        "media_size": "medium",
+        "constrain_to_viewport": false,
+        "media_fit": "contain",
+        "thumbnails_left": true,
+        "gallery_layout": "thumbnail_slider",
+        "media_position": "left",
+        "image_zoom": "none",
+        "mobile_thumbnails": "show",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "comparison_table_YnARAr": {
+      "type": "comparison-table",
+      "blocks": {
+        "voyager_wMNkhU": {
+          "type": "voyager",
+          "settings": {
+            "false_icon": true
+          }
+        },
+        "voyager_pkP4pd": {
+          "type": "voyager",
+          "settings": {
+            "false_icon": true
+          }
+        },
+        "voyager_Wfr64C": {
+          "type": "voyager",
+          "settings": {
+            "false_icon": true
+          }
+        },
+        "voyager_6Ctapw": {
+          "type": "voyager",
+          "settings": {
+            "false_icon": false
+          }
+        },
+        "voyager_iR8fMp": {
+          "type": "voyager",
+          "settings": {
+            "false_icon": false
+          }
+        },
+        "voyager_YWAqjR": {
+          "type": "voyager",
+          "settings": {
+            "false_icon": false
+          }
+        },
+        "voyager_tnthAE": {
+          "type": "voyager",
+          "settings": {
+            "false_icon": false
+          }
+        },
+        "ingredients_KCGAin": {
+          "type": "ingredients",
+          "settings": {
+            "ingredient_title": "Artificial Flavors & Dyes"
+          }
+        },
+        "ingredients_JkfhR6": {
+          "type": "ingredients",
+          "settings": {
+            "ingredient_title": "Artificial Sweeteners"
+          }
+        },
+        "ingredients_jABGQG": {
+          "type": "ingredients",
+          "settings": {
+            "ingredient_title": "Proprietary Blends"
+          }
+        },
+        "ingredients_DzyGxY": {
+          "type": "ingredients",
+          "settings": {
+            "ingredient_title": "Clinically Dosed Ingredients"
+          }
+        },
+        "ingredients_hiztqn": {
+          "type": "ingredients",
+          "settings": {
+            "ingredient_title": "Energy Without the Crash"
+          }
+        },
+        "ingredients_knbbwU": {
+          "type": "ingredients",
+          "settings": {
+            "ingredient_title": "3rd Party Tested"
+          }
+        },
+        "ingredients_TJe9LH": {
+          "type": "ingredients",
+          "settings": {
+            "ingredient_title": "No Banned Substances"
+          }
+        },
+        "others_kWnD8h": {
+          "type": "others",
+          "settings": {
+            "false_icon": false
+          }
+        },
+        "others_4HnEUr": {
+          "type": "others",
+          "settings": {
+            "false_icon": false
+          }
+        },
+        "others_fkwCJV": {
+          "type": "others",
+          "settings": {
+            "false_icon": false
+          }
+        },
+        "others_BRxKKL": {
+          "type": "others",
+          "settings": {
+            "false_icon": true
+          }
+        },
+        "others_NbKLPx": {
+          "type": "others",
+          "settings": {
+            "false_icon": true
+          }
+        },
+        "others_pdBCdP": {
+          "type": "others",
+          "settings": {
+            "false_icon": true
+          }
+        },
+        "others_6EywH6": {
+          "type": "others",
+          "settings": {
+            "false_icon": true
+          }
+        }
+      },
+      "block_order": [
+        "voyager_wMNkhU",
+        "voyager_pkP4pd",
+        "voyager_Wfr64C",
+        "voyager_6Ctapw",
+        "voyager_iR8fMp",
+        "voyager_YWAqjR",
+        "voyager_tnthAE",
+        "ingredients_KCGAin",
+        "ingredients_JkfhR6",
+        "ingredients_jABGQG",
+        "ingredients_DzyGxY",
+        "ingredients_hiztqn",
+        "ingredients_knbbwU",
+        "ingredients_TJe9LH",
+        "others_kWnD8h",
+        "others_4HnEUr",
+        "others_fkwCJV",
+        "others_BRxKKL",
+        "others_NbKLPx",
+        "others_pdBCdP",
+        "others_6EywH6"
+      ],
+      "name": "Comparison table",
+      "settings": {
+        "title": "<p>Why <strong>Voyager Beats</strong> the Rest — Every Time</p>",
+        "decription": "<p>Most pre-workouts are packed with cheap fillers, hidden blends, and artificial junk. We built Voyager to be the opposite: clean, fully disclosed, and clinically dosed — because performance shouldn’t come with compromises.</p>",
+        "voyager_text": "Voyager",
+        "other_text": "Others"
+      }
+    },
+    "collapsible_content_Wd6Lb4": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_6twHfH": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What makes Voyager Pre-Workout different from other brands?",
+            "icon": "none",
+            "row_content": "<p>Voyager stands apart by delivering clean, effective performance fuel without shortcuts. We use clinically dosed ingredients, never underfill to cut costs, and avoid proprietary blends so you know exactly what you're getting. No artificial flavors, dyes, or sweeteners — just science-backed results, not hype.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_hLLWmP": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Does this have any artificial ingredients?",
+            "icon": "none",
+            "row_content": "<p>Voyager stands apart by delivering clean, effective performance fuel without shortcuts. We use clinically dosed ingredients, never underfill to cut costs, and avoid proprietary blends so you know exactly what you're getting. No artificial flavors, dyes, or sweeteners — just science-backed results, not hype.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_VQpctc": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Do you use proprietary blends?",
+            "icon": "none",
+            "row_content": "<p>Voyager stands apart by delivering clean, effective performance fuel without shortcuts. We use clinically dosed ingredients, never underfill to cut costs, and avoid proprietary blends so you know exactly what you're getting. No artificial flavors, dyes, or sweeteners — just science-backed results, not hype.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_zmeUjp": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Are your products safe and tested?",
+            "icon": "none",
+            "row_content": "<p>Voyager stands apart by delivering clean, effective performance fuel without shortcuts. We use clinically dosed ingredients, never underfill to cut costs, and avoid proprietary blends so you know exactly what you're getting. No artificial flavors, dyes, or sweeteners — just science-backed results, not hype.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_CpkKgH": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Do I really need supplements if I’m already eating healthy?",
+            "icon": "none",
+            "row_content": "<p>Voyager stands apart by delivering clean, effective performance fuel without shortcuts. We use clinically dosed ingredients, never underfill to cut costs, and avoid proprietary blends so you know exactly what you're getting. No artificial flavors, dyes, or sweeteners — just science-backed results, not hype.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_DNzWm4": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Will I feel a crash after taking Voyager Pre-Workout?",
+            "icon": "none",
+            "row_content": "<p>Voyager stands apart by delivering clean, effective performance fuel without shortcuts. We use clinically dosed ingredients, never underfill to cut costs, and avoid proprietary blends so you know exactly what you're getting. No artificial flavors, dyes, or sweeteners — just science-backed results, not hype.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_zgthPd": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How much caffeine is in each scoop?",
+            "icon": "none",
+            "row_content": "<p>Voyager stands apart by delivering clean, effective performance fuel without shortcuts. We use clinically dosed ingredients, never underfill to cut costs, and avoid proprietary blends so you know exactly what you're getting. No artificial flavors, dyes, or sweeteners — just science-backed results, not hype.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_gxKdgb": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What is your return or satisfaction guarantee policy?",
+            "icon": "none",
+            "row_content": "<p>Voyager stands apart by delivering clean, effective performance fuel without shortcuts. We use clinically dosed ingredients, never underfill to cut costs, and avoid proprietary blends so you know exactly what you're getting. No artificial flavors, dyes, or sweeteners — just science-backed results, not hype.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_6twHfH",
+        "collapsible_row_hLLWmP",
+        "collapsible_row_VQpctc",
+        "collapsible_row_zmeUjp",
+        "collapsible_row_CpkKgH",
+        "collapsible_row_DNzWm4",
+        "collapsible_row_zgthPd",
+        "collapsible_row_gxKdgb"
+      ],
+      "name": "t:sections.collapsible_content.presets.name",
+      "settings": {
+        "show_layer": true,
+        "caption": "",
+        "heading": "Frequently Asked <strong>Questions</strong>",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "scheme-4",
+        "container_color_scheme": "scheme-4",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 0,
+        "padding_bottom": 100
+      }
+    },
+    "instagram_slider_Ww77Gm": {
+      "type": "instagram-slider",
+      "blocks": {
+        "image_kjqwwU": {
+          "type": "image",
+          "settings": {}
+        },
+        "image_QPVxHW": {
+          "type": "image",
+          "settings": {}
+        },
+        "image_zkHGPT": {
+          "type": "image",
+          "settings": {}
+        },
+        "image_Bpi6My": {
+          "type": "image",
+          "settings": {}
+        },
+        "image_m3pdwM": {
+          "type": "image",
+          "settings": {}
+        },
+        "image_hJiA7D": {
+          "type": "image",
+          "settings": {}
+        },
+        "image_a3NzLa": {
+          "type": "image",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "image_kjqwwU",
+        "image_QPVxHW",
+        "image_zkHGPT",
+        "image_Bpi6My",
+        "image_m3pdwM",
+        "image_hJiA7D",
+        "image_a3NzLa"
+      ],
+      "name": "Instagram Slider",
+      "settings": {
+        "show_instagram_slider": true,
+        "title": "<p>Follow us on <strong>Instagram</strong></p>",
+        "text": "Join our Instagram community for a daily dose of sleep inspiration",
+        "button": "@Voyager_Preworkout",
+        "button_url": "#"
+      }
+    },
+    "custom_accordion_FUTWi4": {
+      "type": "custom-accordion",
+      "blocks": {
+        "panel_943dBh": {
+          "type": "panel",
+          "settings": {
+            "change_direcrion": false,
+            "main_title": "asd"
+          }
+        },
+        "panel_LNEEPG": {
+          "type": "panel",
+          "settings": {
+            "change_direcrion": true,
+            "main_title": "asd"
+          }
+        },
+        "panel_k6JnVa": {
+          "type": "panel",
+          "settings": {
+            "change_direcrion": false,
+            "main_title": "asd"
+          }
+        },
+        "panel_HLbYGm": {
+          "type": "panel",
+          "settings": {
+            "change_direcrion": true,
+            "main_title": "asd"
+          }
+        },
+        "collapse_D7A7Jp": {
+          "type": "collapse",
+          "settings": {
+            "handle": "asd",
+            "question": "asdfasdfasdfsdf asdf asdf",
+            "answer": "<p> asdf sdfas asdf asdf</p><p> asdf sdfas asdf asdf</p><p> asdf sdfas asdf asdf</p><p> asdf sdfas asdf asdf</p>"
+          }
+        },
+        "collapse_bhRM93": {
+          "type": "collapse",
+          "settings": {
+            "handle": "asd",
+            "question": "asdfasdfasdfsdf asdf asdf",
+            "answer": "<p> asdf sdfas asdf asdf</p><p> asdf sdfas asdf asdf</p><p> asdf sdfas asdf asdf</p><p> asdf sdfas asdf asdf</p>"
+          }
+        },
+        "collapse_KACbiU": {
+          "type": "collapse",
+          "settings": {
+            "handle": "asd",
+            "question": "asdfasdfasdfsdf asdf asdf",
+            "answer": "<p> asdf sdfas asdf asdf</p><p> asdf sdfas asdf asdf</p><p> asdf sdfas asdf asdf</p><p> asdf sdfas asdf asdf</p>"
+          }
+        },
+        "collapse_prmPz6": {
+          "type": "collapse",
+          "settings": {
+            "handle": "asd",
+            "question": "asdfasdfasdfsdf asdf asdf",
+            "answer": "<p> asdf sdfas asdf asdf</p><p> asdf sdfas asdf asdf</p><p> asdf sdfas asdf asdf</p><p> asdf sdfas asdf asdf</p>"
+          }
+        }
+      },
+      "block_order": [
+        "panel_943dBh",
+        "panel_LNEEPG",
+        "panel_k6JnVa",
+        "panel_HLbYGm",
+        "collapse_D7A7Jp",
+        "collapse_bhRM93",
+        "collapse_KACbiU",
+        "collapse_prmPz6"
+      ],
+      "name": "Custom Accordion",
+      "settings": {}
+    },
+    "module_info_8yrb3r": {
+      "type": "module-info",
+      "blocks": {
+        "block_4MU79Q": {
+          "type": "block",
+          "settings": {
+            "image": "shopify://shop_images/Group_4800_05b06e7f-fc94-43e3-8cd8-a3a2f4508efc.png",
+            "title": "Extreme Pump & Performance"
+          }
+        },
+        "block_dTcieK": {
+          "type": "block",
+          "settings": {
+            "image": "shopify://shop_images/Group_4799_7057eddc-58a6-4181-a6f1-c3eab850c338.png",
+            "title": "Electrolytes and Vitamins"
+          }
+        },
+        "block_wpQbJc": {
+          "type": "block",
+          "settings": {
+            "image": "shopify://shop_images/Group_4797_7e5f335d-b653-413b-8a4e-66d34f9b45c9.png",
+            "title": "No artificial Flavors, Sweeteners, or Dyes"
+          }
+        }
+      },
+      "block_order": [
+        "block_4MU79Q",
+        "block_dTcieK",
+        "block_wpQbJc"
+      ],
+      "name": "Module Info",
+      "settings": {
+        "bg_image": "shopify://shop_images/243bf3dc5676d75a1aa9c4e0db38c8fb4ceab080.jpg",
+        "title": "<p>30 <strong>Full-Size </strong>Servings</p>",
+        "content": "<p>No half measures here — every serving is a full scoop, just the way it should be. None of that “<strong>two-scoops-equal-one-serving</strong>” nonsense. What you see is what you get: 30 full, uncompromised servings to fuel your goals without the guesswork.</p>",
+        "position_img": "shopify://shop_images/Transparent_-_Planet_Punch_Angle_3_2a726107-8855-4238-84ea-dda95f62abd4.png",
+        "image": "shopify://shop_images/Supplement_facts_1.png"
+      }
+    },
+    "contact_form_QGaHCp": {
+      "type": "contact-form",
+      "name": "t:sections.contact-form.presets.name",
+      "settings": {
+        "bg_image": "shopify://shop_images/243bf3dc5676d75a1aa9c4e0db38c8fb4ceab080.jpg",
+        "heading": "Contact form",
+        "content": "Not seeing it? We're friends here, ask us!",
+        "image": "shopify://shop_images/Product_1.png",
+        "heading_size": "h1",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "custom_stack_Pkhp4d": {
+      "type": "custom-stack",
+      "blocks": {
+        "block_HGgpgW": {
+          "type": "block",
+          "settings": {
+            "title": "L-Citrulline",
+            "content": "Enhances Pump"
+          }
+        },
+        "block_pkGceU": {
+          "type": "block",
+          "settings": {
+            "title": "L-Citrulline",
+            "content": "Enhances Pump"
+          }
+        },
+        "block_dTJb8U": {
+          "type": "block",
+          "settings": {
+            "title": "L-Citrulline",
+            "content": "Enhances Pump"
+          }
+        },
+        "block_JYW8tR": {
+          "type": "block",
+          "settings": {
+            "title": "L-Citrulline",
+            "content": "Enhances Pump"
+          }
+        },
+        "block_jwnQH8": {
+          "type": "block",
+          "settings": {
+            "title": "L-Citrulline",
+            "content": "Enhances Pump"
+          }
+        },
+        "block_UU3tY9": {
+          "type": "block",
+          "settings": {
+            "title": "L-Citrulline",
+            "content": "Enhances Pump"
+          }
+        },
+        "block_xLBGbB": {
+          "type": "block",
+          "settings": {
+            "title": "L-Citrulline",
+            "content": "Enhances Pump"
+          }
+        },
+        "block_CK84m8": {
+          "type": "block",
+          "settings": {
+            "title": "L-Citrulline",
+            "content": "Enhances Pump"
+          }
+        },
+        "block_BkwTWF": {
+          "type": "block",
+          "settings": {
+            "title": "L-Citrulline",
+            "content": "Enhances Pump"
+          }
+        },
+        "block_LXDqJe": {
+          "type": "block",
+          "settings": {
+            "title": "L-Citrulline",
+            "content": "Enhances Pump"
+          }
+        }
+      },
+      "block_order": [
+        "block_HGgpgW",
+        "block_pkGceU",
+        "block_dTJb8U",
+        "block_JYW8tR",
+        "block_jwnQH8",
+        "block_UU3tY9",
+        "block_xLBGbB",
+        "block_CK84m8",
+        "block_BkwTWF",
+        "block_LXDqJe"
+      ],
+      "name": "Custom Stack",
+      "settings": {
+        "title": "<p>SO what’s in <strong>the scoop</strong>?<br/><br/></p>",
+        "content": "Most pre-workouts are packed with cheap fillers, hidden blends, and artificial junk. We built Voyager to be the opposite: clean, fully disclosed, and clinically dosed — because performance shouldn’t come with compromises."
+      }
+    }
+  },
+  "order": [
+    "banner_qhNgGq",
+    "hero_banner_rPNg9d",
+    "content_with_images_gTa7aH",
+    "workout_zzRhTL",
+    "featured_product_WrGmDk",
+    "comparison_table_YnARAr",
+    "collapsible_content_Wd6Lb4",
+    "instagram_slider_Ww77Gm",
+    "custom_accordion_FUTWi4",
+    "module_info_8yrb3r",
+    "contact_form_QGaHCp",
+    "custom_stack_Pkhp4d"
+  ]
+}
+  

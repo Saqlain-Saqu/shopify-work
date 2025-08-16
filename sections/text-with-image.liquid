@@ -1,0 +1,106 @@
+{{ "text-with-image.css" | asset_url | stylesheet_tag }}
+
+<div class="text-with-image">
+    <div class="page-width">
+        <div class="text-with-image__wrapper">
+            <div class="text-with-image__alpha">
+                {% if section.settings.title != blank %}
+                    <div class="text-with-image__title h-medium">
+                        {{ section.settings.title }}
+                    </div>
+                {% endif %}
+                {% if section.settings.description != blank %}
+                    <div class="text-with-image__description p-medium">
+                        {{ section.settings.description }}
+                    </div>
+                {% endif %}
+            </div>
+            <div class="text-with-image__beta">
+                {% for block in section.blocks %}
+                    {% if block.settings.image != blank %}
+                        <div class="text-with-image__beta_item">
+                            {% if block.settings.btn_text != blank %}
+                                <a href="btn_url" class="text-with-image__beta_btn">
+                                    {{ block.settings.btn_text }}
+                                </a>
+                            {% endif %}
+                            <div class="text-with-image__beta_image">
+                                <img src="{{ block.settings.image | image_url: width: "1000x"  }}" alt="">
+                            </div>
+                            <div class="text-with-image__beta_content">
+                                {% if block.settings.title != blank %}
+                                    <h4 class="text-with-image__beta__title">
+                                        {{ block.settings.title }}
+                                    </h4>
+                                {% endif %}
+                                {% if block.settings.description != blank %}
+                                    <div class="text-with-image__beta_description">
+                                        {{ block.settings.description }}
+                                    </div>
+                                {% endif %}
+                            </div>
+                        </div>
+                    {% endif %}
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</div>
+{% schema %}
+  {
+    "name": "Text with image",
+    "settings": [
+      {
+        "type": "richtext",
+        "id": "title",
+        "label": "Title",
+        "default": "<p>Into fitness? <strong>Big on supplements</strong>?</p>"
+      },
+      {
+        "type": "richtext",
+        "id": "description",
+        "label": "Description",
+        "default": "<p>Promote Voyager Supplement and earn by sharing premium products you believe in. Join our crew, inspire others, and boost your income while helping people crush their fitness goals.</p>"
+      },
+    ],
+    "blocks": [
+      {
+        "name": "block",
+        "type": "block",
+        "limit": 2,
+        "settings": [
+           {
+             "type": "image_picker",
+             "id": "image",
+             "label": "Image"
+           },
+           {
+             "type": "text",
+             "id": "btn_text",
+             "label": "Button text"
+           },
+           {
+             "type": "url",
+             "id": "btn_url",
+             "label": "Button url"
+           },
+           {
+             "type": "text",
+             "id": "title",
+             "label": "Title"
+           },
+           {
+             "type": "richtext",
+             "id": "description",
+             "label": "Description"
+           },
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Text with image",
+      }
+    ]
+  }
+{% endschema %}

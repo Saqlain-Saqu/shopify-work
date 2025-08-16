@@ -1,0 +1,123 @@
+.banner {
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+.banner::after {
+    content: "";
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+    background: linear-gradient(355.45deg, #000000 19.55%, rgba(0, 0, 0, 0) 82.94%);
+    width: 100%;
+    pointer-events: none;
+    height: 100%;
+}
+.banner img{
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+.banner__beta--image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 0.2s ease-out;
+  will-change: transform;
+}
+.banner .banner__content {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.banner > .page-width {
+    position: relative;
+    z-index: 1;
+}
+.banner .banner__content--beta {
+    flex: 1;
+}
+.banner .banner__alpha--text {
+    font-size: 26px;
+    color: var(--color-white);
+    margin-bottom: 24px;
+}
+.banner .banner__alpha--title {
+    color: var(--color-white);
+    margin-bottom: 40px;
+}
+.banner .banner__alpha--title strong {
+  color: transparent;
+  -webkit-text-stroke: 3px var(--color-scarlet-bloom);
+  text-stroke: 3px var(--color-scarlet-bloom);           
+}
+.banner a.banner__alpha--button.primary-btn {
+    border-radius: 60px;
+    text-decoration: unset;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    max-width: fit-content;
+}
+.banner .banner__button--icon {
+    width: 16px;
+    height: 16px;
+    transform: rotate(-45deg);
+    display: revert;
+}
+.banner .banner__button--icon svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+.banner .banner__content--alpha {
+    max-width: 40%;
+    flex: 40%;
+}
+@media screen and (max-width: 1326px) {
+    .banner {
+        padding-top: 94px;
+    }
+}
+@media screen and (max-width: 1279px) {
+    .banner {
+        padding: 100px 0 40px;
+    }
+    .banner .banner__alpha--text {
+        font-size: 22px;
+        margin-bottom: 20px;
+    }
+    .banner .banner__alpha--title {
+        font-size: 80px;
+    }
+}
+@media screen and (max-width: 990px) {
+    .banner .banner__alpha--text {
+        font-size: 18px;
+    }
+    .banner .banner__alpha--title {
+        font-size: 70px;
+    }
+}
+@media screen and (max-width: 767px) {
+    .banner .banner__content {
+        flex-direction: column-reverse;
+    }
+    .banner .banner__content--alpha,
+    .banner .banner__content--beta {
+        max-width: 100%;
+        flex: 100%;
+        width: 100%;
+    }
+    .banner .banner__alpha--title p {
+        display: flex;
+        column-gap: 12px;
+        flex-wrap: wrap;
+    }
+    .banner .banner__alpha--title p br {
+        display: none;
+    }
+}

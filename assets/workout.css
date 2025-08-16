@@ -1,0 +1,98 @@
+.workout {
+    position: relative;
+    padding: 70px 0;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+.workout img,
+.workout svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+.wrokout__card {
+    padding: 30px 28px;
+    border-radius: 24px;
+    border: 2px solid #2B2B2B;
+    height: auto;
+    box-sizing: border-box;
+}
+.workout__title {
+    max-width: 550px;
+    margin: 0 0 30px;
+}
+.wrokout__btn {
+    margin: 30px 0 0;
+}
+.wrokout__card_title {
+    font-family: "Space Grotesk";
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 110.00000000000001%;
+    letter-spacing: 0px;
+    vertical-align: middle;
+    margin: 0 0 16px;
+}
+.wrokout__card_title p {
+    margin: 0;
+}
+.wrokout__card_description {
+    font-family: "Space Grotesk";
+    font-weight: 300;
+    font-style: Light;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    color: #fff;
+}
+.wrokout__card_description p {
+    margin: 0 0 12px;
+}
+.wrokout__card_description > * {
+    margin: 0;
+}
+.wrokout__card_description ul,
+.wrokout__card_description ul {
+    padding-left: 20px;
+}
+.wrokout__card_description ul li {
+    font-family: "Space Grotesk";
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    color: #fff;
+    margin: 0 0 10px;
+}
+.wrokout__card_description ul li:last-child {
+    margin: 0;
+}
+.wrokout__card_image {
+    max-width: 56px;
+    height: 56px;
+    margin: 0 0 24px;
+}
+.wrokout_bg_image {
+    max-width: 500px;
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    right: 0;
+}
+@media screen and (max-width:767px) {
+    .wrokout__card {
+        padding: 24px 16px;
+        border-radius: 16px;
+    }
+    .wrokout__card_title {
+        font-size: 20px;
+    }
+    .wrokout__card_description ,
+    .wrokout__card_description ul li {
+        font-size: 14px;
+    }
+    .workout {
+        padding: 40px 0;
+    }
+}

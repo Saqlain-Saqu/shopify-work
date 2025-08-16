@@ -1,0 +1,93 @@
+{{ "content-with-images.css" | asset_url | stylesheet_tag }}
+
+<div class="content-with-images">
+    <div class="page-width">
+        <div class="content-with-images__wrapper">
+            <div class="content-with-images__alpha">
+                {% if section.settings.title != blank %}
+                    <div class="content-with-images__title h-medium">
+                        {{ section.settings.title }}
+                    </div>
+                {% endif %}
+                {% if section.settings.description != blank %}
+                    <div class="content-with-images__description p-medium">
+                        {{ section.settings.description }}
+                    </div>
+                {% endif %}
+                {% if section.settings.btn_text != blank %}
+                    <a href="{{ section.settings.btn_url }}" class="content-with-images__btn button desktop">
+                        <span>{{ section.settings.btn_text }}</span>
+                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M13.75 0.999999C13.75 0.585786 13.4142 0.25 13 0.249999L6.25 0.249999C5.83579 0.249999 5.5 0.585786 5.5 0.999999C5.5 1.41421 5.83579 1.75 6.25 1.75H12.25V7.75C12.25 8.16421 12.5858 8.5 13 8.5C13.4142 8.5 13.75 8.16421 13.75 7.75L13.75 0.999999ZM1 13L1.53033 13.5303L13.5303 1.53033L13 0.999999L12.4697 0.469669L0.46967 12.4697L1 13Z" fill="white"/>
+                        </svg>
+                    </a>
+                {% endif %}
+            </div>
+            <div class="content-with-images__beta">
+                {% if section.settings.image_1 != blank %}
+                    <div class="content-with-images__beta_image content-with-images__beta_first">
+                        <img src="{{ section.settings.image_1 | image_url: width: "1000x"  }}" alt="">
+                    </div>
+                {% endif %}
+                {% if section.settings.image_2 != blank %}
+                    <div class="content-with-images__beta_image content-with-images__beta_sec">
+                        <img src="{{ section.settings.image_2 | image_url: width: "1000x"  }}" alt="">
+                    </div>
+                {% endif %}
+            </div>
+            {% if section.settings.btn_text != blank %}
+                <a href="{{ section.settings.btn_url }}" class="content-with-images__btn button mobile">
+                    <span>{{ section.settings.btn_text }}</span>
+                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M13.75 0.999999C13.75 0.585786 13.4142 0.25 13 0.249999L6.25 0.249999C5.83579 0.249999 5.5 0.585786 5.5 0.999999C5.5 1.41421 5.83579 1.75 6.25 1.75H12.25V7.75C12.25 8.16421 12.5858 8.5 13 8.5C13.4142 8.5 13.75 8.16421 13.75 7.75L13.75 0.999999ZM1 13L1.53033 13.5303L13.5303 1.53033L13 0.999999L12.4697 0.469669L0.46967 12.4697L1 13Z" fill="white"/>
+                    </svg>
+                </a>
+            {% endif %}
+        </div>
+    </div>
+</div>
+{% schema %}
+  {
+    "name": "Centent with images",
+    "settings": [
+      {
+        "type": "richtext",
+        "id": "title",
+        "label": "Title",
+        "default": "<p>Our Newest retail partner</p>"
+      },
+      {
+        "type": "richtext",
+        "id": "description",
+        "label": "Description",
+        "default": "<p>Fresh Thyme just got even fresher! You can now find Voyager Pre-Workout in all their stores. No shipping, no waiting—just grab, go, and get after it.</p>"
+      },
+      {
+        "type": "text",
+        "id": "btn_text",
+        "label": "Button text",
+        "default": "Locate a Store"
+      },
+      {
+        "type": "url",
+        "id": "btn_url",
+        "label": "Button url"
+      },
+      {
+        "type": "image_picker",
+        "id": "image_1",
+        "label": "Frist image"
+      },
+      {
+        "type": "image_picker",
+        "id": "image_2",
+        "label": "Sec image"
+      },
+    ],
+    "presets": [
+      {
+        "name": "Centent with images",
+      }
+    ]
+  }
+{% endschema %}

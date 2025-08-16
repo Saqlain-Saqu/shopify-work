@@ -1,0 +1,116 @@
+.icon-with-text {
+    position: relative;
+    padding: 70px 0;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+.icon-with-text img,
+.icon-with-text svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+.icon-with-text__wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.icon-with-text__card {
+    max-width: calc(25% - 15px);
+    flex: calc(25% - 15px);
+    padding: 30px 28px;
+    border-radius: 24px;
+    border: 2px solid #2B2B2B;
+    height: auto;
+    box-sizing: border-box;
+}
+.icon-with-text__card_title {
+    font-family: "Space Grotesk";
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 110.00000000000001%;
+    letter-spacing: 0px;
+    vertical-align: middle;
+    margin: 0 0 16px;
+}
+.icon-with-text__card_title p {
+    margin: 0;
+}
+.icon-with-text__card_description {
+    font-family: "Space Grotesk";
+    font-weight: 300;
+    font-style: Light;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    color: #fff;
+}
+.icon-with-text__card_description p {
+    margin: 0 0 12px;
+}
+.icon-with-text__card_description > * {
+    margin: 0;
+}
+.icon-with-text__card_description ul,
+.icon-with-text__card_description ul {
+    padding-left: 20px;
+}
+.icon-with-text__card_description ul li {
+    font-family: "Space Grotesk";
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    color: #fff;
+    margin: 0 0 10px;
+}
+.icon-with-text__card_description ul li:last-child {
+    margin: 0;
+}
+.icon-with-text__card_image {
+    max-width: 56px;
+    height: 56px;
+    margin: 0 0 24px;
+}
+@media screen and (max-width:1340px) {
+    .icon-with-text__card {
+        max-width: calc(30% - 15px);
+        flex: calc(30% - 15px);
+    }
+}
+@media screen and (max-width:1269px) {
+    .icon-with-text__card {
+        max-width: calc(33.33% - 14px);
+        flex: calc(33.33% - 14px);
+    }
+}
+@media screen and (max-width:990px) {
+    .icon-with-text__card {
+        max-width: calc(50% - 10px);
+        flex: calc(50% - 10px);
+    }
+}
+@media screen and (max-width:767px) {
+    .icon-with-text__card {
+        padding: 24px 16px;
+        border-radius: 16px;
+    }
+    .icon-with-text__card_title {
+        font-size: 20px;
+    }
+    .icon-with-text__card_description ,
+    .icon-with-text__card_description ul li {
+        font-size: 14px;
+    }
+    .icon-with-text {
+        padding: 40px 0;
+    }
+}
+@media screen and (max-width:560px) {
+    .icon-with-text__card {
+       max-width: calc(50% - 10px);
+        flex: calc(50% - 10px);
+    }
+}

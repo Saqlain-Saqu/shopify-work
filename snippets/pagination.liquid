@@ -1,0 +1,80 @@
+{% comment %}
+  Renders a set of links for paginated results. Must be used within paginate tags.
+
+  Usage:
+  {% paginate results by 2 %}
+    {% render 'pagination', paginate: paginate, anchor: '#yourID' %}
+  {% endpaginate %}
+
+  Accepts:
+  - paginate: {Object}
+  - anchor: {String} (optional) This can be added so that on page reload it takes you to wherever you've placed your anchor tag.
+{% endcomment %}
+
+{{ 'component-pagination.css' | asset_url | stylesheet_tag }}
+
+{%- if paginate.parts.size > 0 -%}
+  <div class="pagination-wrapper">
+    <nav class="pagination" role="navigation" aria-label="{{ 'general.pagination.label' | t }}">
+      <ul class="pagination__list list-unstyled" role="list">
+        {% comment %} {%- if paginate.previous -%} {% endcomment %}
+          <li>
+            <a
+              href="{{ paginate.previous.url }}{{ anchor }}"
+              class="pagination__item pagination__item--next pagination__item-arrow link motion-reduce"
+              aria-label="{{ 'general.pagination.previous' | t }}"
+            >
+            <svg width="51" height="51" viewBox="0 0 51 51" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="25.5" cy="25.5" r="25.5" transform="rotate(-180 25.5 25.5)" fill="#E13C5D"/>
+            <path d="M16.7365 24.2929C16.346 24.6834 16.346 25.3166 16.7365 25.7071L23.1005 32.0711C23.491 32.4616 24.1242 32.4616 24.5147 32.0711C24.9052 31.6805 24.9052 31.0474 24.5147 30.6569L18.8579 25L24.5147 19.3431C24.9052 18.9526 24.9052 18.3195 24.5147 17.9289C24.1242 17.5384 23.491 17.5384 23.1005 17.9289L16.7365 24.2929ZM33 26C33.5523 26 34 25.5523 34 25C34 24.4477 33.5523 24 33 24L33 25L33 26ZM17.4437 25L17.4437 26L33 26L33 25L33 24L17.4437 24L17.4437 25Z" fill="white"/>
+            </svg>
+            </a>
+          </li>
+        {% comment %} {%- endif -%} {% endcomment %}
+
+        {%- for part in paginate.parts -%}
+          <li>
+            {%- if part.is_link -%}
+              <a
+                href="{{ part.url }}{{ anchor }}"
+                class="pagination__item link"
+                aria-label="{{ 'general.pagination.page' | t: number: part.title }}"
+              >
+                {{- part.title -}}
+              </a>
+            {%- else -%}
+              {%- if part.title == paginate.current_page -%}
+                <a
+                  role="link"
+                  aria-disabled="true"
+                  class="pagination__item pagination__item--current light"
+                  aria-current="page"
+                  aria-label="{{ 'general.pagination.page' | t: number: part.title }}"
+                >
+                  {{- part.title -}}
+                </a>
+              {%- else -%}
+                <span class="pagination__item">{{ part.title }}</span>
+              {%- endif -%}
+            {%- endif -%}
+          </li>
+        {%- endfor -%}
+
+        {% comment %} {%- if paginate.next -%} {% endcomment %}
+          <li>
+            <a
+              href="{{ paginate.next.url }}{{ anchor }}"
+              class="pagination__item pagination__item--prev pagination__item-arrow link motion-reduce"
+              aria-label="{{ 'general.pagination.next' | t }}"
+            >
+             <svg width="51" height="51" viewBox="0 0 51 51" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="25.5" cy="25.5" r="25.5" fill="#E13C5D"/>
+                <path d="M34.2635 26.7071C34.654 26.3166 34.654 25.6834 34.2635 25.2929L27.8995 18.9289C27.509 18.5384 26.8758 18.5384 26.4853 18.9289C26.0948 19.3195 26.0948 19.9526 26.4853 20.3431L32.1421 26L26.4853 31.6569C26.0948 32.0474 26.0948 32.6805 26.4853 33.0711C26.8758 33.4616 27.509 33.4616 27.8995 33.0711L34.2635 26.7071ZM18 25C17.4477 25 17 25.4477 17 26C17 26.5523 17.4477 27 18 27L18 26L18 25ZM33.5563 26L33.5563 25L18 25L18 26L18 27L33.5563 27L33.5563 26Z" fill="white"/>
+                </svg>
+            </a>
+          </li>
+        {% comment %} {%- endif -%} {% endcomment %}
+      </ul>
+    </nav>
+  </div>
+{%- endif -%}

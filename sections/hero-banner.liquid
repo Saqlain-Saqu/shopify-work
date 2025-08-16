@@ -1,0 +1,64 @@
+{{ "hero-banner.css" | asset_url | stylesheet_tag }}
+
+<div class="hero-banner">
+  <div class="page-width">
+    <div class="hero__banner__wrapper">
+      {%- if section.settings.image != blank or section.settings.image1 != blank -%}
+        {%- if section.settings.image != blank -%}
+          <div class="hero-banner__banner-img desktop">
+            <img src="{{ section.settings.image | image_url: width: '1600' }}" alt="">
+          </div>
+        {%- endif -%}
+        {%- if section.settings.image1 != blank -%}
+          <div class="hero-banner__banner-img mobile">
+            <img src="{{ section.settings.image1 | image_url: width: '1600' }}" alt="">
+          </div>
+        {%- else -%}
+          {%- if section.settings.image != blank -%}
+            <div class="hero-banner__banner-img mobile">
+              <img src="{{ section.settings.image | image_url: width: '1600' }}" alt="">
+            </div>
+          {%- endif -%}
+        {%- endif -%}
+      {%- endif -%}
+      <div class="hero-banner__content">
+        {%- if section.settings.title != blank -%}
+          <div class="hero-banner__title h-large ">{{ section.settings.title }}</div>
+        {%- endif -%}
+        {%- if section.settings.content != blank -%}
+          <div class="hero-banner__para p-large">{{ section.settings.content }}</div>
+        {%- endif -%}
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+  {
+    "name": "Hero Banner",
+    "settings": [
+      {
+        "type": "image_picker",
+        "id": "image",
+        "label": "Desktop Image"
+      }, {
+        "type": "image_picker",
+        "id": "image1",
+        "label": "Mobile Image"
+      }, {
+        "type": "richtext",
+        "id": "title",
+        "label": "Title"
+      }, {
+        "type": "richtext",
+        "id": "content",
+        "label": "Content"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Hero Banner"
+      }
+    ]
+  }
+{% endschema %}

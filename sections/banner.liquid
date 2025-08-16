@@ -1,0 +1,106 @@
+{{ "banner.css" | asset_url | stylesheet_tag }}
+
+{% style %}
+    .banner-{{ section.id }} {
+        background-image: url('{{ section.settings.background_image | image_url: width: '2000x' }}');
+    }
+{% endstyle %}
+<div class="banner banner-{{ section.id }}">
+    <div class="page-width">
+        <div class="banner__wrapper">
+            <div class="banner__content">
+                <div class="banner__content--alpha">
+                    <div class="banner__alpha--inner">
+                        {% if section.settings.text != blank %}
+                            <div class="banner__alpha--text p-large">{{ section.settings.text }}</div>
+                        {% endif %}
+                        {% if section.settings.title != blank %}
+                            <h1 class="banner__alpha--title h-large">{{ section.settings.title }}</h1>
+                        {% endif %}
+                        {% if section.settings.button_text != blank %}
+                            <a href="{{ section.settings.btn_url }}" class="banner__alpha--button button">
+                                <span>{{ section.settings.button_text }}</span>
+                                <span class="banner__button--icon">
+                                    <svg viewBox="0 0 14 10" fill="none" aria-hidden="true" focusable="false" class="icon icon-arrow" xmlns="http://www.w3.org/2000/svg">
+                                        <path fill-rule="evenodd" clip-rule="evenodd" d="M8.537.808a.5.5 0 01.817-.162l4 4a.5.5 0 010 .708l-4 4a.5.5 0 11-.708-.708L11.793 5.5H1a.5.5 0 010-1h10.793L8.646 1.354a.5.5 0 01-.109-.546z" fill="currentColor">
+                                        </path>
+                                    </svg>
+                                </span>
+                            </a>
+                        {% endif %}
+                    </div>
+                </div>
+                {% if section.settings.banner_image != blank %}
+                    <div class="banner__content--beta">
+                        <div class="banner__beta--image">
+                            <img src="{{ section.settings.banner_image | image_url: width: '1440x' }}" alt="">
+                        </div>
+                    </div>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const container = document.querySelector('.banner__beta--image');
+  const img = container?.querySelector('img');
+
+  if (!container || !img) return;
+
+  container.addEventListener('mousemove', function(e) {
+    const rect = container.getBoundingClientRect();
+    const x = ((e.clientX - rect.left) / rect.width - 0.5) * 20; // X axis movement
+    const y = ((e.clientY - rect.top) / rect.height - 0.5) * 20; // Y axis movement
+
+    img.style.transform = `translate(${x}px, ${y}px)`; // No scale here
+  });
+
+  container.addEventListener('mouseleave', function() {
+    img.style.transform = 'translate(0, 0)';
+  });
+});
+</script>
+
+{% schema %}
+{
+    "name": "Banner",
+    "settings": [
+        {
+            "type": "image_picker",
+            "id": "background_image",
+            "label": "Background image"
+        },
+        {
+            "type": "richtext",
+            "id": "text",
+            "label": "Banner text"
+        },
+        {
+            "type": "richtext",
+            "id": "title",
+            "label": "Banner title"
+        },
+        {
+            "type": "text",
+            "id": "button_text",
+            "label": "Banner button text"
+        },
+        {
+            "type": "url",
+            "id": "btn_url",
+            "label": "Banner button URL"
+        },
+        {
+            "type": "image_picker",
+            "id": "banner_image",
+            "label": "Banner image"
+        }
+    ],
+    "presets": [
+        {
+            "name": "Banner"
+        }
+    ]
+}
+{% endschema %}

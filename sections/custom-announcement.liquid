@@ -1,0 +1,56 @@
+{{"custom-announcement.css" | asset_url | stylesheet_tag}}
+
+<div class="custom-announcement">
+    <div class="custom-announcement__wrapper" js-custom-announcement-scrolling>
+        {% for i in (1..3) %}
+            {%- for block in section.blocks -%}
+                {%- if block.settings.text != blank -%}
+                    <div class="custom-announcement__text">
+                        {{ block.settings.text }}
+                    </div>
+                {%- endif -%}
+            {%- endfor -%}
+        {% endfor %}
+    </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jQuery.Marquee/1.5.0/jquery.marquee.min.js"></script>
+<script>
+    const logosSectionScrolling = document.querySelector('[js-custom-announcement-scrolling]');
+    if (logosSectionScrolling) {
+        $(logosSectionScrolling).marquee({
+            duration: 50000,
+            gap: 0,
+            delayBeforeStart: 0,
+            direction: 'left',
+            duplicated: true,
+            startVisible: true
+        });
+    }
+</script>
+
+{% schema %}
+  {
+    "name": "Alternate announcement",
+    "settings": [],
+    "blocks": [
+      {
+        "name": "Text",
+        "type": "block",
+        "settings": [
+            {
+              "type": "text",
+              "id": "text",
+              "label": "Text"
+            },
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Alternate announcement"
+      }
+    ]
+  }
+{% endschema %}

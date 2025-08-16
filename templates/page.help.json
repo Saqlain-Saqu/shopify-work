@@ -1,0 +1,153 @@
+{
+  "sections": {
+    "custom_accordion_r6xyeG": {
+      "type": "custom-accordion",
+      "blocks": {
+        "panel_HQENL7": {
+          "type": "panel",
+          "settings": {
+            "change_direcrion": false,
+            "main_title": "shipping"
+          }
+        },
+        "collapse_H3HkRL": {
+          "type": "collapse",
+          "settings": {
+            "handle": "shipping",
+            "question": "HOW LONG UNTIL I RECEIVE MY ORDER?",
+            "answer": "<p>You can typically expect to receive your order within 3-7 business days after purchase.Your order will be processed within 24 hours. After it has left our facility, shipping will typically be 2-6 business days depending on your shipping address.<\/p>"
+          }
+        },
+        "collapse_gQYzc7": {
+          "type": "collapse",
+          "settings": {
+            "handle": "shipping",
+            "question": "hoW CAN I TRACK MY ORDER?",
+            "answer": "<p>You can typically expect to receive your order within 3-7 business days after purchase.Your order will be processed within 24 hours. After it has left our facility, shipping will typically be 2-6 business days depending on your shipping address.<\/p>"
+          }
+        },
+        "panel_KcGjmb": {
+          "type": "panel",
+          "settings": {
+            "change_direcrion": true,
+            "main_title": "Returns & Refunds"
+          }
+        },
+        "collapse_RhcxFf": {
+          "type": "collapse",
+          "settings": {
+            "handle": "Returns & Refunds",
+            "question": "DO YOU ACCEPT RETURNS?",
+            "answer": "<p>For first time purchases, if you are not completely satisified, we offer full refunds up to 14 days after purchase.<br\/>No returns necessary to receive your refund!<\/p>"
+          }
+        },
+        "collapse_kn7RfG": {
+          "type": "collapse",
+          "settings": {
+            "handle": "Returns & Refunds",
+            "question": "Does Voyager contain any allergens?",
+            "answer": "<p>For first time purchases, if you are not completely satisified, we offer full refunds up to 14 days after purchase.<br\/>No returns necessary to receive your refund!<\/p>"
+          }
+        },
+        "panel_mVnFVw": {
+          "type": "panel",
+          "settings": {
+            "change_direcrion": false,
+            "main_title": "Pre-Workout"
+          }
+        },
+        "collapse_iUQqrA": {
+          "type": "collapse",
+          "settings": {
+            "handle": "Pre-Workout",
+            "question": "What type of workouts is Voyager Pre-Workout best for?",
+            "answer": "<p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Qui praesentium facilis vitae aspernatur enim minus, est harum modi expedita ducimus suscipit? Quia.<\/p>"
+          }
+        },
+        "collapse_aWjWMR": {
+          "type": "collapse",
+          "settings": {
+            "handle": "Pre-Workout",
+            "question": "WHY MY SKIN IS TINGLING?",
+            "answer": "<p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Qui praesentium facilis vitae aspernatur enim minus, est harum modi expedita ducimus suscipit? Quia.<\/p>"
+          }
+        },
+        "collapse_KRMi8e": {
+          "type": "collapse",
+          "settings": {
+            "handle": "Pre-Workout",
+            "question": "wHY IS MY PRE-WORKOUT CLUMPING?",
+            "answer": "<p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Qui praesentium facilis vitae aspernatur enim minus, est harum modi expedita ducimus suscipit? Quia.<\/p>"
+          }
+        },
+        "collapse_cVpzcr": {
+          "type": "collapse",
+          "settings": {
+            "handle": "Pre-Workout",
+            "question": "cAN I TAKE PRE-WORKOUT EVERY DAY?",
+            "answer": "<p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Qui praesentium facilis vitae aspernatur enim minus, est harum modi expedita ducimus suscipit? Quia.<\/p>"
+          }
+        },
+        "panel_RmMCV6": {
+          "type": "panel",
+          "settings": {
+            "change_direcrion": true,
+            "main_title": "General"
+          }
+        },
+        "collapse_nin3YA": {
+          "type": "collapse",
+          "settings": {
+            "handle": "General",
+            "question": "WHAT PAYMENT TYPES DO YOU ACCEPT?",
+            "answer": "<p>We accept Credit Card, AMEX, PayPal, Apple Pay, Google Pay and Shop Pay as payment options at checkout.<\/p>"
+          }
+        },
+        "collapse_LKTm3N": {
+          "type": "collapse",
+          "settings": {
+            "handle": "General",
+            "question": "DO YOU OFFER A BRAND AMBASSADOR PROGRAM?",
+            "answer": "<p>We accept Credit Card, AMEX, PayPal, Apple Pay, Google Pay and Shop Pay as payment options at checkout.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "panel_HQENL7",
+        "collapse_H3HkRL",
+        "collapse_gQYzc7",
+        "panel_KcGjmb",
+        "collapse_RhcxFf",
+        "collapse_kn7RfG",
+        "panel_mVnFVw",
+        "collapse_iUQqrA",
+        "collapse_aWjWMR",
+        "collapse_KRMi8e",
+        "collapse_cVpzcr",
+        "panel_RmMCV6",
+        "collapse_nin3YA",
+        "collapse_LKTm3N"
+      ],
+      "name": "Custom Accordion",
+      "settings": {}
+    },
+    "contact_form_W77DL9": {
+      "type": "contact-form",
+      "name": "t:sections.contact-form.presets.name",
+      "settings": {
+        "bg_image": "shopify:\/\/shop_images\/243bf3dc5676d75a1aa9c4e0db38c8fb4ceab080.jpg",
+        "heading": "Contact us",
+        "content": "Not seeing it? We're friends here, ask us!",
+        "image": "shopify:\/\/shop_images\/Product.png",
+        "heading_size": "h1",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 100
+      }
+    }
+  },
+  "order": [
+    "custom_accordion_r6xyeG",
+    "contact_form_W77DL9"
+  ]
+}

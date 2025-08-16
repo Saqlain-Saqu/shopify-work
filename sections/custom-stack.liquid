@@ -1,0 +1,69 @@
+{{ "custom-stack.css" | asset_url | stylesheet_tag }}
+
+<div class="custom-stack">
+    <div class="page-width">
+        <div class="custom-stack__wrapper">
+            <div class="custom-stack__content">
+                {%- if section.settings.title != blank -%}
+                    <div class="custo-stack__content--title h-medium">{{ section.settings.title }}</div>
+                {%- endif -%}
+                {%- if section.settings.content != blank -%}
+                    <div class="custo-stack__content--para p-xsmall">{{ section.settings.content }}</div>
+                {%- endif -%}
+            </div>  
+            <div class="custom-stack__grid">
+                {% for block in section.blocks %}
+                    <div class="custom-stack__grid-item">
+                        {%- if block.settings.title != blank -%}
+                            <div class="custom-stack__grid--title p-medium">{{ block.settings.title }}</div>
+                        {%- endif -%}
+                        {%- if block.settings.content != blank -%}
+                            <div class="custom-stack__grid--para p-xsmall">{{ block.settings.content }}</div>
+                        {%- endif -%}
+                    </div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</div>   
+
+{% schema %}
+{
+    "name": "Custom Stack",
+    "settings": [   
+            {
+                "type": "richtext",
+                "id": "title",
+                "label": "Title"
+            },
+            {
+                "type": "text",
+                "id": "content",
+                "label": "Content"
+            }
+        ],
+    "blocks": [
+        {
+            "type": "block",
+            "name": "Stack Block",
+            "settings": [
+                {
+                    "type": "text",
+                    "id": "title",
+                    "label": "Title"
+                },
+                {
+                    "type": "text",  
+                    "id": "content",
+                    "label": "Content"
+                } 
+            ]
+        }
+    ],
+    "presets": [
+        {
+            "name": "Custom Stack"
+        }
+    ]
+}
+{% endschema %}

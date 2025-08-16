@@ -1,0 +1,130 @@
+{{ "blog-newsletter.css" |  asset_url |  stylesheet_tag }}
+
+<section class="blog-newsletter">
+  <div class="page-width">
+    <div class="blog-newsletter__overlay ">
+        <div class="blog-newsletter__content" style="background-image: url({{ section.settings.bg_image | img_url: '1600x' }});">
+        <h2 class="blog-newsletter__title h-large">
+            {% if blog.title %}
+            {{ blog.title }}
+            {% else %}
+            {{ section.settings.custom_title }}
+            {% endif %}
+        </h2>
+        {% if blog.description or section.settings.custom_desc != blank %}
+            <div class="blog-newsletter__desc p-large">
+                {% if blog.description != blank %}
+                {{ blog.description }}
+                {% else %}
+                {{ section.settings.custom_desc }}
+                {% endif %}
+            </div>
+        {% endif %}
+            {% form 'customer', class: 'newsletter-form' %}
+                <input type="hidden" name="contact[tags]" value="newsletter">
+                <div
+                class="newsletter-form__field-wrapper{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
+                {% if settings.animations_reveal_on_scroll %}
+                    data-cascade
+                    style="--animation-order: {{ forloop.index }};"
+                {% endif %}
+                >
+                <div class="field">
+                    <input
+                    id="NewsletterForm--{{ section.id }}"
+                    type="email"
+                    name="contact[email]"
+                    class="field__input "
+                    value="{{ form.email }}"
+                    aria-required="true"
+                    autocorrect="off"
+                    autocapitalize="off"
+                    autocomplete="email"
+                    {% if form.errors %}
+                        autofocus
+                        aria-invalid="true"
+                        aria-describedby="Newsletter-error--{{ section.id }}"
+                    {% elsif form.posted_successfully? %}
+                        aria-describedby="Newsletter-success--{{ section.id }}"
+                    {% endif %}
+                    placeholder="Email:"
+                    required
+                    >
+                    <button
+                    type="submit"
+                    class="newsletter-form__button primary-btn"
+                    name="commit"
+                    id="Subscribe"
+                    aria-label="{{ 'newsletter.button_label' | t }}"
+                    >
+                    SubMIT
+                    </button>
+                </div>
+                {%- if form.errors -%}
+                    <small class="newsletter-form__message form__message" id="Newsletter-error--{{ section.id }}">
+                    {%- render 'icon-error' -%}
+                    {{- form.errors.translated_fields.email | capitalize }}
+                    {{ form.errors.messages.email -}}
+                    </small>
+                {%- endif -%}
+                </div>
+                {%- if form.posted_successfully? -%}
+                <h3
+                    class="newsletter-form__message newsletter-form__message--success form__message"
+                    id="Newsletter-success--{{ section.id }}"
+                    tabindex="-1"
+                    autofocus
+                >
+                    {% render 'icon-success' -%}
+                    {{- 'newsletter.success' | t }}
+                </h3>
+                {%- endif -%}
+            {% endform %}
+        </div>
+    </div>
+  </div>
+  <div class="bg-svg">
+    <svg width="638" height="1174" viewBox="0 0 638 1174" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <g filter="url(#filter0_f_157_1912)">
+    <circle cx="614" cy="560" r="219" fill="#E13C5D" fill-opacity="0.5"/>
+    </g>
+    <defs>
+    <filter id="filter0_f_157_1912" x="0.100006" y="-53.9" width="1227.8" height="1227.8" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+    <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+    <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+    <feGaussianBlur stdDeviation="197.45" result="effect1_foregroundBlur_157_1912"/>
+    </filter>
+    </defs>
+    </svg>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Blog Newsletter",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "bg_image",
+      "label": "Background Image"
+    },
+    {
+      "type": "text",
+      "id": "custom_title",
+      "label": "Custom Blog Title",
+      "default": "BLOGS"
+    },
+    {
+      "type": "richtext",
+      "id": "custom_desc",
+      "label": "Custom Blog Description"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Blog Newsletter",
+      "category": "Blog"
+    }
+  ]
+}
+{% endschema %}

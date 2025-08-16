@@ -1,0 +1,112 @@
+{{ "voyager-section.css" |  asset_url |  stylesheet_tag }}
+
+<section class="voyager-section">
+    <div class="page-width">
+        <div class="voyager-section__wrapper">
+            <div class="voyager-section__grid-item">
+                {% if section.settings.title != blank %}
+                    <h3 class="voyager-card__title h-medium">{{ section.settings.title }}</h3>
+                {% endif %}
+                  <div class="voyager-section__content">
+                    {% if section.blocks.size > 0 %}
+                        <div class="voyager-section__grid">
+                            {% for block in section.blocks %}
+                                <div class="voyager-card ">
+                                    <div class="requirements">
+                                        {% if block.settings.requirements_title != '' %}
+                                            <div class="voyager-card__requirement-title">
+                                                {{ block.settings.requirements_title }}
+                                            </div>
+                                        {% endif %}
+                                        {% if block.settings.requirements != '' %}
+                                            <div class="voyager-card__requirements">
+                                                {{ block.settings.requirements }}
+                                            </div>
+                                        {% endif %}
+                                        {% if block.settings.requirements_text != '' %}
+                                            <div class="voyager-card__benefits">
+                                                {{ block.settings.requirements_text }}
+                                            </div>
+                                        {% endif %}
+                                    </div>
+                                    <div class="benefits">
+                                        {% if block.settings.benefits != '' %}
+                                            <div class="voyager-card__requirements">
+                                                {{ block.settings.benefits }}
+                                            </div>
+                                        {% endif %}
+                                        {% if block.settings.benefits_text != '' %}
+                                            <div class="voyager-card__benefits">
+                                                {{ block.settings.benefits_text }}
+                                            </div>
+                                        {% endif %}
+                                    </div>
+                                </div>
+                            {% endfor %}
+                        </div>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% schema %}
+{
+  "name": "Voyager Chain ",
+  "settings": [
+    {
+        "type":"richtext",
+        "id": "title",
+        "label": "Title"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "rank",
+      "name": "Rank Card",
+      "settings": [
+        {
+          "type": "text",
+          "id": "requirements_title",
+          "label": "Requirement Title"
+        },
+        {
+          "type": "text",
+          "id": "requirements",
+          "label": "Requirements"
+        },
+        {
+          "type": "richtext",
+          "id": "requirements_text",
+          "label": "Requirements Text"
+        },
+        {
+          "type": "text",
+          "id": "benefits",
+          "label": "benefits Title"
+        },
+        {
+          "type": "richtext",
+          "id": "benefits_text",
+          "label": "Benefits"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 5,
+  "presets": [
+    {
+      "name": "Voyager Chain",
+      "category": "Custom Sections",
+      "blocks": [
+        { "type": "rank" },
+        { "type": "rank" },
+        { "type": "rank" },
+        { "type": "rank" },
+        { "type": "rank" }
+      ]
+    }
+  ]
+}
+{% endschema %}

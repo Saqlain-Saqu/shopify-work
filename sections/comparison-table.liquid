@@ -1,0 +1,201 @@
+{{ "comparison-table.css" | asset_url | stylesheet_tag }}
+
+<div class="comparison-table image-animation-section">
+    <div class="page-width">
+        <div class="comparison-table__wrapper">
+            <div class="comparison-table__header">
+                {% if section.settings.title != blank %}
+                 <h2 class="comparison__table__title">{{ section.settings.title }}</h2>
+                {% endif %}
+                {% if section.settings.decription != blank %}
+                    <div class="comparison-table__description">{{ section.settings.decription }}</div>
+                {% endif %}
+            </div>
+            <div class="comparison-table__content">
+                <div class="comparison-table__content--table">
+                    {% if section.settings.voyager_text != blank %}
+                        <span class="comparison-table__content--title">{{ section.settings.voyager_text }}</span>
+                    {% endif %}
+                    <div class="comparison-table__content--inner">
+                        {% for block in section.blocks %}
+                            {% if block.type == "voyager" %}
+                                {% if block.settings.false_icon %}
+                                    <span class="comparison-table__icon cross-icon">
+                                        <svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                                            <rect width="24" height="24" transform="translate(0.607422)" fill="url(#pattern0_82_1887)"/>
+                                            <defs>
+                                            <pattern id="pattern0_82_1887" patternContentUnits="objectBoundingBox" width="1" height="1">
+                                            <use xlink:href="#image0_82_1887" transform="scale(0.0125)"/>
+                                            </pattern>
+                                            <image id="image0_82_1887" width="80" height="80" preserveAspectRatio="none" xlink:href="data:image/png;base64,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"/>
+                                            </defs>
+                                        </svg>
+                                    </span>
+                                {% else %}
+                                    <span class="comparison-table__icon correct-icon">
+                                        <svg width="39" height="39" viewBox="0 0 39 39" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M8 20.75L16.5312 29.2812L33.5938 11" stroke="#48CAE4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    </span>
+                                {% endif %}
+                            {% endif %}
+                        {% endfor %}
+                    </div>
+                </div>
+                <div class="comparison-table__content--ingredients">
+                    {% for block in section.blocks %}
+                        {% if block.type == "ingredients" %}
+                            <span class="comparison-table__ingredient">{{ block.settings.ingredient_title }}</span>
+                        {% endif %}
+                    {% endfor %}
+                </div>
+                <div class="comparison-table__content--table">
+                    {% if section.settings.other_text != blank %}
+                        <span class="comparison-table__content--title">{{ section.settings.other_text }}</span>
+                    {% endif %}
+                    <div class="comparison-table__content--inner">
+                        {% for block in section.blocks %}
+                            {% if block.type == "others" %}
+                                {% if block.settings.false_icon %}
+                                    <span class="comparison-table__icon cross-icon">
+                                        <svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                                            <rect width="24" height="24" transform="translate(0.607422)" fill="url(#pattern0_82_1887)"/>
+                                            <defs>
+                                            <pattern id="pattern0_82_1887" patternContentUnits="objectBoundingBox" width="1" height="1">
+                                            <use xlink:href="#image0_82_1887" transform="scale(0.0125)"/>
+                                            </pattern>
+                                            <image id="image0_82_1887" width="80" height="80" preserveAspectRatio="none" xlink:href="data:image/png;base64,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"/>
+                                            </defs>
+                                        </svg>
+                                    </span>
+                                {% else %}
+                                    <span class="comparison-table__icon correct-icon">
+                                        <svg width="39" height="39" viewBox="0 0 39 39" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M8 20.75L16.5312 29.2812L33.5938 11" stroke="#48CAE4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    </span>
+                                {% endif %}
+                            {% endif %}
+                        {% endfor %}
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    {% if section.settings.image_left != blank %}
+        <span class="comparison-table__left--shadow">
+            <svg width="437" height="1072" viewBox="0 0 437 1072" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g filter="url(#filter0_f_82_1880)">
+                <circle cx="-99" cy="536" r="228" fill="#48CAE4"></circle>
+                </g>
+                <defs>
+                <filter id="filter0_f_82_1880" x="-634.1" y="0.899994" width="1070.2" height="1070.2" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                <feFlood flood-opacity="0" result="BackgroundImageFix"></feFlood>
+                <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"></feBlend>
+                <feGaussianBlur stdDeviation="153.55" result="effect1_foregroundBlur_82_1880"></feGaussianBlur>
+                </filter>
+                </defs>
+            </svg>
+        </span>
+        <div class="comparison-table__image--left image-animation-image">
+            <img src="{{ section.settings.image_left |  image_url: width: '1000x' }}" alt="">
+        </div>
+    {% endif %}
+    {% if section.settings.image_right != blank %}
+        <span class="comparison-table__right--shadow">
+            <svg width="457" height="1072" viewBox="0 0 457 1072" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g filter="url(#filter0_f_82_1776)">
+                <circle cx="536" cy="536" r="228" fill="#E13C5D"/>
+                </g>
+                <defs>
+                <filter id="filter0_f_82_1776" x="0.899994" y="0.899994" width="1070.2" height="1070.2" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+                <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+                <feGaussianBlur stdDeviation="153.55" result="effect1_foregroundBlur_82_1776"/>
+                </filter>
+                </defs>
+            </svg>
+        </span>
+        <div class="comparison-table__image--right image-animation-image">
+            <img src="{{ section.settings.image_right |  image_url: width: '1000x' }}" alt="">
+        </div>
+    {% endif %}
+</div>
+
+{% schema %}
+{
+    "name": "Comparison table",
+    "settings": [
+        {
+            "type": "richtext",
+            "id": "title",
+            "label": "Title"
+        },
+        {
+            "type": "richtext",
+            "id": "decription",
+            "label": "Decription"
+        },
+        {
+            "type": "text",
+            "id": "voyager_text",
+            "label": "Voyager text"
+        },
+        {
+            "type": "text",
+            "id": "other_text",
+            "label": "Other text"
+        },
+        {
+            "type": "image_picker",
+            "id": "image_left",
+            "label": "Position image (Left)"
+        },
+        {
+            "type": "image_picker",
+            "id": "image_right",
+            "label": "Position image (Right)"
+        }
+    ],
+    "blocks": [
+        {
+            "type": "voyager",
+            "name": "Voyager",
+            "settings": [
+                {
+                    "type": "checkbox",
+                    "id": "false_icon",
+                    "label": "False icon"   
+                }
+            ]
+        },
+        {
+            "type": "ingredients",
+            "name": "Ingredients",
+            "settings": [
+                {
+                    "type": "text",
+                    "id": "ingredient_title",
+                    "label": "Ingredient title"   
+                }
+            ]
+        },
+        {
+            "type": "others",
+            "name": "Others",
+            "settings": [
+                {
+                    "type": "checkbox",
+                    "id": "false_icon",
+                    "label": "False icon"   
+                }
+            ]
+        }
+    ],
+    "presets": [
+        {
+            "name": "Comparison table"
+        }
+    ]
+}
+{% endschema %}
